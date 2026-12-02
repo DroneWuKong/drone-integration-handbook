@@ -85,6 +85,7 @@ def inspect(source,previous,today,fetch=fetch_source):
     except Exception as error:
         result={**previous,"checked":today.isoformat(),"status":"unavailable","error":type(error).__name__}
         result.pop("http_status",None)
+        if 'monitor_url' in locals() and monitor_url!=source["url"]:result["monitored_url"]=monitor_url
         if isinstance(error,urllib.error.HTTPError):result["http_status"]=error.code
         task("source-unavailable",previous.get("digest","unknown"))
     age=(today-date.fromisoformat(source["accessed"])).days

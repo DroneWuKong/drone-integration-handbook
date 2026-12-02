@@ -9,7 +9,7 @@ The non-renewing research trial remains expired (2026-10-16). It has 46 lifetime
 ## Repairs
 
 - Source-monitor tasks now resolve a prior `source-unavailable` incident after a successful retrieval and resolve `verification-due` only after the versioned evidence registry advances the source review date. Content-change tasks remain open for review. Previously, cleared transient conditions stayed in the queue indefinitely.
-- The ST STM32N6 and NXP i.MX 95 citations retain their original public landing-page links, while monitoring can use explicit HTTPS manufacturer documentation/part pages that are less dependent on dynamic product-page routing. Switching monitored bytes opens a content-change review; it does not advance the factual review date. The ST HTML documentation index is used instead of the multi-megabyte PDF so the monitor's existing four-megabyte safety bound remains intact.
+- The NXP i.MX 95 citation retains its original public landing-page link, while monitoring can use NXP's HTTPS data-sheet portal, which is less dependent on product-page routing. Switching monitored bytes opens a content-change review; it does not advance the factual review date. A proposed alternate ST route succeeded locally but still timed out on the GitHub-hosted production runner, so it was removed instead of claiming a repair that was not reproduced in production.
 - Emerging-project discovery now requires an explicit UAS, flight, autopilot or navigation anchor after the broad query match. A generic GStreamer robotic-arm console can no longer displace a drone-relevant project merely because it is recently active.
 
 ## Current primary-source review
@@ -21,5 +21,6 @@ Notable version scope remains unchanged: the handbook covers ArduCopter 4.7.1 wh
 ## Remaining blockers
 
 - Ten factual source reviews remain overdue from 2026-11-06 until the independent exact-statement process advances them.
+- The ST STM32N6 landing page remains intermittently unavailable to the production runner. Its last successful automated retrieval was 2026-11-26; current ST primary documentation was inspected separately, but that does not reset the automated or factual-review status.
 - Eight existing provider responses remain inaccessible with HTTP 401. Correct access to the original provider project is required; paid research must not be renewed or duplicated to work around that failure.
 - Repository descriptions, stars, releases and push dates remain watch metadata only. Private repository material remains restricted to the existing sanitized export route, and publication holds are unchanged.
