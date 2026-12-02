@@ -487,11 +487,11 @@
       "url": "https://www.nxp.com/products/i.MX95",
       "accessed": "2026-10-07",
       "checked": "2026-12-02",
-      "status": "unavailable",
-      "error": "HTTPError",
-      "http_status": 404,
-      "last_success": null,
-      "monitored_url": null,
+      "status": "reachable",
+      "error": null,
+      "http_status": null,
+      "last_success": "2026-12-02",
+      "monitored_url": "https://docs.nxp.com/bundle/IMX95IEC/page/topics/introduction.html",
       "due": "2026-11-06"
     },
     {

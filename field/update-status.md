@@ -76,7 +76,7 @@ Reachability is a check; the verification date below is the last factual review.
 | [OpenHD adapter compatibility](https://openhdfpv.org/hardware/wifi-adapters/) | 2026-10-07 | 2026-12-02 | reachable | 2026-11-06 (overdue) |
 | [PX4 v1.17 Offboard](https://docs.px4.io/v1.17/en/flight_modes/offboard) | 2026-10-07 | 2026-12-02 | reachable | 2026-11-06 (overdue) |
 | [STM32N6 manufacturer series page](https://www.st.com/en/microcontrollers-microprocessors/stm32n6-series.html) | 2026-10-07 | 2026-12-02 | unavailable (TimeoutError) | 2026-11-06 (overdue) |
-| [NXP i.MX 95 manufacturer page](https://www.nxp.com/products/i.MX95) | 2026-10-07 | 2026-12-02 | unavailable (HTTP 404) | 2026-11-06 (overdue) |
+| [NXP i.MX 95 manufacturer page](https://www.nxp.com/products/i.MX95) | 2026-10-07 | 2026-12-02 | reachable | 2026-11-06 (overdue) |
 | [PX4 Guide: Mounting the Flight Controller](https://docs.px4.io/main/en/assembly/mount_and_orient_controller) | 2026-10-18 | 2026-12-02 | reachable | 2027-04-16 |
 | [ArduPilot: Sensor Position Offset Compensation](https://ardupilot.org/copter/docs/common-sensor-offset-compensation.html) | 2026-10-18 | 2026-12-02 | reachable | 2027-04-16 |
 | [ROS REP 103: Standard Units of Measure and Coordinate Conventions](https://www.ros.org/reps/rep-0103.html) | 2026-10-18 | 2026-12-02 | reachable | 2027-04-16 |
