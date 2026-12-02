@@ -35,7 +35,7 @@ These links are research leads, not approval to upgrade. Covered versions and fa
 
 | Repository | Observed revision | Last push | Check attempted | Status |
 |---|---|---|---|---|
-| [DroneWuKong/droneclear_Forge](https://github.com/DroneWuKong/droneclear_Forge) | 6237bba98b93 | 2026-12-01 | 2026-12-02 | observed |
+| [DroneWuKong/droneclear_Forge](https://github.com/DroneWuKong/droneclear_Forge) | 0944c08a30b1 | 2026-12-02 | 2026-12-02 | observed |
 | [DroneWuKong/forge-data](https://github.com/DroneWuKong/forge-data) | 3041642fdca3 | 2026-10-04 | 2026-12-02 | observed |
 | [DroneWuKong/MultiProtocol-UAS-TAK-Bridge](https://github.com/DroneWuKong/MultiProtocol-UAS-TAK-Bridge) | c74a271057b5 | 2026-11-25 | 2026-12-02 | observed |
 | [DroneWuKong/Orqa_H7_PX4_Ports](https://github.com/DroneWuKong/Orqa_H7_PX4_Ports) | 84d228c63dc8 | 2026-10-24 | 2026-12-02 | observed |
@@ -44,9 +44,9 @@ These links are research leads, not approval to upgrade. Covered versions and fa
 | [DroneWuKong/Orqa_Betaflight_Ports](https://github.com/DroneWuKong/Orqa_Betaflight_Ports) | b868a56f4392 | 2026-11-04 | 2026-12-02 | observed |
 | [DroneWuKong/Orqa_ArduPilot_Ports](https://github.com/DroneWuKong/Orqa_ArduPilot_Ports) | b86bbcfa77be | 2026-11-24 | 2026-12-02 | observed |
 | [DroneWuKong/betaflight-improvements](https://github.com/DroneWuKong/betaflight-improvements) | 48f0c9a3f37c | 2026-10-23 | 2026-12-02 | observed |
-| [kornia/kornia-slam](https://github.com/kornia/kornia-slam) | 5a1b1fbbb448 | 2026-12-02 | 2026-12-02 | observed |
+| [fonneyx/autonomous-drone-vision](https://github.com/fonneyx/autonomous-drone-vision) | 0c83288d8944 | 2026-12-02 | 2026-12-02 | observed |
 | [rsasaki0109/visloc-rs](https://github.com/rsasaki0109/visloc-rs) | 5a1390822a46 | 2026-12-02 | 2026-12-02 | observed |
-| [RoverRobotics/rover_land](https://github.com/RoverRobotics/rover_land) | 7f7bb0b8dc60 | 2026-12-02 | 2026-12-02 | observed |
+| [BeyondRobotix/Arduino-DroneCAN](https://github.com/BeyondRobotix/Arduino-DroneCAN) | c14dc7918d43 | 2026-12-02 | 2026-12-02 | observed |
 
 ## Source checks and review dates
 

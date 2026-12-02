@@ -158,8 +158,8 @@
   "repositories": [
     {
       "repository": "DroneWuKong/droneclear_Forge",
-      "revision": "6237bba98b93b66fe9af5a38c8af17b985d02d94",
-      "pushed": "2026-12-01T13:39:55Z",
+      "revision": "0944c08a30b1407da7897d641abb13ead8508412",
+      "pushed": "2026-12-02T13:36:32Z",
       "checked": "2026-12-02",
       "status": "observed"
     },
@@ -220,23 +220,23 @@
       "status": "observed"
     },
     {
-      "repository": "kornia/kornia-slam",
-      "revision": "5a1b1fbbb44811514ba03507874be539d8597b42",
-      "pushed": "2026-12-02T03:01:44Z",
+      "repository": "fonneyx/autonomous-drone-vision",
+      "revision": "0c83288d8944dfa3b1ad5d27cfbe403cfc875608",
+      "pushed": "2026-12-02T14:12:53Z",
       "checked": "2026-12-02",
       "status": "observed"
     },
     {
       "repository": "rsasaki0109/visloc-rs",
       "revision": "5a1390822a46212687877df0bef9e06a6927e271",
-      "pushed": "2026-12-02T02:25:08Z",
+      "pushed": "2026-12-02T13:17:51Z",
       "checked": "2026-12-02",
       "status": "observed"
     },
     {
-      "repository": "RoverRobotics/rover_land",
-      "revision": "7f7bb0b8dc609ee4b57888cf9053a6a3859d79ea",
-      "pushed": "2026-12-02T02:07:40Z",
+      "repository": "BeyondRobotix/Arduino-DroneCAN",
+      "revision": "c14dc7918d43f4ed90b86cd5044fef0fc7450323",
+      "pushed": "2026-12-02T13:10:05Z",
       "checked": "2026-12-02",
       "status": "observed"
     }
@@ -251,6 +251,7 @@
       "error": null,
       "http_status": null,
       "last_success": "2026-12-02",
+      "monitored_url": null,
       "due": "2027-01-01"
     },
     {
@@ -262,6 +263,7 @@
       "error": null,
       "http_status": null,
       "last_success": "2026-12-02",
+      "monitored_url": null,
       "due": "2027-10-01"
     },
     {
@@ -273,6 +275,7 @@
       "error": null,
       "http_status": null,
       "last_success": "2026-12-02",
+      "monitored_url": null,
       "due": "2027-10-01"
     },
     {
@@ -284,6 +287,7 @@
       "error": null,
       "http_status": null,
       "last_success": "2026-12-02",
+      "monitored_url": null,
       "due": "2027-10-01"
     },
     {
@@ -295,6 +299,7 @@
       "error": null,
       "http_status": null,
       "last_success": "2026-12-02",
+      "monitored_url": null,
       "due": "2027-10-01"
     },
     {
@@ -306,6 +311,7 @@
       "error": null,
       "http_status": null,
       "last_success": "2026-12-02",
+      "monitored_url": null,
       "due": "2027-10-01"
     },
     {
@@ -317,6 +323,7 @@
       "error": null,
       "http_status": null,
       "last_success": "2026-12-02",
+      "monitored_url": null,
       "due": "2026-12-31"
     },
     {
@@ -328,6 +335,7 @@
       "error": null,
       "http_status": null,
       "last_success": "2026-12-02",
+      "monitored_url": null,
       "due": "2026-12-31"
     },
     {
@@ -339,6 +347,7 @@
       "error": null,
       "http_status": null,
       "last_success": "2026-12-02",
+      "monitored_url": null,
       "due": "2026-12-31"
     },
     {
@@ -350,6 +359,7 @@
       "error": null,
       "http_status": null,
       "last_success": "2026-12-02",
+      "monitored_url": null,
       "due": "2026-12-31"
     },
     {
@@ -361,6 +371,7 @@
       "error": null,
       "http_status": null,
       "last_success": "2026-12-02",
+      "monitored_url": null,
       "due": "2026-12-31"
     },
     {
@@ -372,6 +383,7 @@
       "error": null,
       "http_status": null,
       "last_success": "2026-12-02",
+      "monitored_url": null,
       "due": "2026-11-06"
     },
     {
@@ -383,6 +395,7 @@
       "error": null,
       "http_status": null,
       "last_success": "2026-12-02",
+      "monitored_url": null,
       "due": "2026-11-06"
     },
     {
@@ -394,6 +407,7 @@
       "error": null,
       "http_status": null,
       "last_success": "2026-12-02",
+      "monitored_url": null,
       "due": "2026-11-06"
     },
     {
@@ -405,6 +419,7 @@
       "error": null,
       "http_status": null,
       "last_success": "2026-12-02",
+      "monitored_url": null,
       "due": "2026-11-06"
     },
     {
@@ -416,6 +431,7 @@
       "error": null,
       "http_status": null,
       "last_success": "2026-12-02",
+      "monitored_url": null,
       "due": "2026-11-06"
     },
     {
@@ -427,6 +443,7 @@
       "error": null,
       "http_status": null,
       "last_success": "2026-12-02",
+      "monitored_url": null,
       "due": "2026-11-06"
     },
     {
@@ -438,6 +455,7 @@
       "error": null,
       "http_status": null,
       "last_success": "2026-12-02",
+      "monitored_url": null,
       "due": "2026-11-06"
     },
     {
@@ -449,6 +467,7 @@
       "error": null,
       "http_status": null,
       "last_success": "2026-12-02",
+      "monitored_url": null,
       "due": "2026-11-06"
     },
     {
@@ -460,6 +479,7 @@
       "error": "TimeoutError",
       "http_status": null,
       "last_success": "2026-11-26",
+      "monitored_url": null,
       "due": "2026-11-06"
     },
     {
@@ -471,6 +491,7 @@
       "error": "HTTPError",
       "http_status": 404,
       "last_success": null,
+      "monitored_url": null,
       "due": "2026-11-06"
     },
     {
@@ -482,6 +503,7 @@
       "error": null,
       "http_status": null,
       "last_success": "2026-12-02",
+      "monitored_url": null,
       "due": "2027-04-16"
     },
     {
@@ -493,6 +515,7 @@
       "error": null,
       "http_status": null,
       "last_success": "2026-12-02",
+      "monitored_url": null,
       "due": "2027-04-16"
     },
     {
@@ -504,6 +527,7 @@
       "error": null,
       "http_status": null,
       "last_success": "2026-12-02",
+      "monitored_url": null,
       "due": "2027-04-16"
     },
     {
@@ -515,6 +539,7 @@
       "error": null,
       "http_status": null,
       "last_success": "2026-12-02",
+      "monitored_url": null,
       "due": "2027-04-16"
     },
     {
@@ -526,6 +551,7 @@
       "error": null,
       "http_status": null,
       "last_success": "2026-12-02",
+      "monitored_url": null,
       "due": "2027-04-16"
     },
     {
@@ -537,6 +563,7 @@
       "error": null,
       "http_status": null,
       "last_success": "2026-12-02",
+      "monitored_url": null,
       "due": "2027-04-16"
     },
     {
@@ -548,6 +575,7 @@
       "error": null,
       "http_status": null,
       "last_success": "2026-12-02",
+      "monitored_url": null,
       "due": "2027-04-16"
     },
     {
@@ -559,6 +587,7 @@
       "error": null,
       "http_status": null,
       "last_success": "2026-12-02",
+      "monitored_url": null,
       "due": "2027-04-16"
     },
     {
@@ -570,6 +599,7 @@
       "error": null,
       "http_status": null,
       "last_success": "2026-12-02",
+      "monitored_url": null,
       "due": "2027-04-16"
     }
   ]
