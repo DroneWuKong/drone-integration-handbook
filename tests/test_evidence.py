@@ -72,6 +72,29 @@ class EvidenceTests(unittest.TestCase):
         self.assertEqual(merged["legacy-a"]["superseded_by"],stable)
         self.assertEqual(merged["legacy-b"]["state"],"superseded")
 
+    def test_monitor_resolves_only_transient_tasks_when_condition_clears(self):
+        old={task_id("test",reason):{"id":task_id("test",reason),"source_id":"test","reason":reason,
+             "observed":"2026-11-01","state":"needs-review"}
+             for reason in ("source-unavailable","verification-due","source-content-changed")}
+        other=task_id("other","source-unavailable")
+        old[other]={"id":other,"source_id":"other","reason":"source-unavailable",
+            "observed":"2026-11-01","state":"needs-review"}
+        merged=merge_tasks(old,[],date(2026,12,2),"test")
+        self.assertEqual(merged[task_id("test","source-unavailable")]["resolution"],"source-reachable")
+        self.assertEqual(merged[task_id("test","verification-due")]["resolution"],"review-date-advanced")
+        self.assertEqual(merged[task_id("test","source-content-changed")]["state"],"needs-review")
+        self.assertEqual(merged[other]["state"],"needs-review")
+
+    def test_monitor_can_use_explicit_official_monitor_url(self):
+        source={"id":"test","url":"https://example.test/landing",
+            "monitor_url":"https://docs.example.test/datasheet.pdf",
+            "accessed":"2026-12-02","review_days":30}
+        seen=[]
+        _,result,tasks=inspect(source,{},date(2026,12,2),lambda url:seen.append(url) or "digest")
+        self.assertEqual(seen,[source["monitor_url"]])
+        self.assertEqual(result["monitored_url"],source["monitor_url"])
+        self.assertEqual(tasks,[])
+
     def test_correction_is_draft_deduplicable_and_preserves_old_version(self):
         from prepare_correction import prepare
         data=json.loads((ROOT/"data/evidence.json").read_text());old=json.dumps(data,sort_keys=True);claim=data["claims"][0]

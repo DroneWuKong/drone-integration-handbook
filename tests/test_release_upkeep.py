@@ -95,3 +95,14 @@ class ReleaseUpkeepTests(unittest.TestCase):
         rendered = render_emerging(self.watch(OSError('unavailable')))
         self.assertIn('check unavailable; release unknown', rendered)
         self.assertNotIn('none observed', rendered)
+
+    def test_generic_robotics_video_project_is_not_a_uas_candidate(self):
+        generic={'full_name':'example/arm-console','description':'GStreamer robotics web console',
+            'language':'Python','size':1,'pushed_at':'2026-12-02T01:00:00Z'}
+        uas={**generic,'full_name':'example/uav-video','description':'GStreamer video for a drone autopilot'}
+        def reader(resource):
+            if resource.startswith('search/'):return {'items':[generic,uas]}
+            return []
+        projects=emerging_watch({'emerging_queries':['topic:gstreamer topic:robotics']},reader,
+            date(2026,12,2))['projects']
+        self.assertEqual([row['repository'] for row in projects],['example/uav-video'])
