@@ -94,6 +94,9 @@ class EvidenceTests(unittest.TestCase):
         self.assertEqual(seen,[source["monitor_url"]])
         self.assertEqual(result["monitored_url"],source["monitor_url"])
         self.assertEqual(tasks,[])
+        def unavailable(_):raise TimeoutError()
+        _,failed,_=inspect(source,{},date(2026,12,2),unavailable)
+        self.assertEqual(failed["monitored_url"],source["monitor_url"])
 
     def test_correction_is_draft_deduplicable_and_preserves_old_version(self):
         from prepare_correction import prepare
