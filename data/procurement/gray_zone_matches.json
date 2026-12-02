@@ -1,31 +1,10 @@
 {
-  "generated_at": "2026-12-01T10:40:28.512504+00:00",
-  "federal_awards_total": 782,
+  "generated_at": "2026-12-02T10:40:37.244208+00:00",
+  "federal_awards_total": 787,
   "gray_zone_federal_matches": 0,
-  "news_signals_total": 87,
-  "gray_zone_news_mentions": 13,
+  "news_signals_total": 89,
+  "gray_zone_news_mentions": 10,
   "all_gray_zone_signals": [
-    {
-      "id": "sol-c6b685da65",
-      "source": "news",
-      "source_label": "Legis1",
-      "type": "news_signal",
-      "title": "DJI Spent $650K Lobbying Against Chinese Drone Ban - Legis1",
-      "agency": "",
-      "sub_agency": "",
-      "recipient": "",
-      "amount": null,
-      "award_id": null,
-      "posted_date": "Wed, 29 Oct 2025 07:00:00 GMT",
-      "deadline": null,
-      "naics": null,
-      "set_aside": null,
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1EdUVzaDRmRGo4dzVRS3NHZ3BUdjFvbEVEeGVQeXB3c1l0anNTWEpTSGk4ZDlWMmhvNVRYRTgxT184c0pibFlwM0ZaeEhPOTFPZ1dyWkJRSFlFQ1BRTGN6NlBfeWU?oc=5",
-      "gray_zone_flag": true,
-      "blue_uas_flag": false,
-      "query": "DJI ban government procurement alternative",
-      "scraped_at": "2026-12-01T10:40:28.512504+00:00"
-    },
     {
       "id": "sol-0db57d1b61",
       "source": "news",
@@ -45,49 +24,7 @@
       "gray_zone_flag": true,
       "blue_uas_flag": false,
       "query": "Autel government purchase law enforcement",
-      "scraped_at": "2026-12-01T10:40:28.512504+00:00"
-    },
-    {
-      "id": "sol-5ce0858ca1",
-      "source": "news",
-      "source_label": "DroneDJ",
-      "type": "news_signal",
-      "title": "Rick Scott doubles down on DJI and Autel drone restrictions as FCC reviews appeals - DroneDJ",
-      "agency": "",
-      "sub_agency": "",
-      "recipient": "",
-      "amount": null,
-      "award_id": null,
-      "posted_date": "Thu, 29 Oct 2026 07:00:00 GMT",
-      "deadline": null,
-      "naics": null,
-      "set_aside": null,
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA4YVhGblJKcTFhVDd4amRHeVdxX013RHQ1bGNSSDFCb2VVTmZQZHRDb0lpMU9NSnJUQkN4SHVYYXI2bmk4SGhzODRFdmR5MjREbE1EekdOVGZVaWdCejZsT083Z0prVlE?oc=5",
-      "gray_zone_flag": true,
-      "blue_uas_flag": false,
-      "query": "Autel government purchase law enforcement",
-      "scraped_at": "2026-12-01T10:40:28.512504+00:00"
-    },
-    {
-      "id": "sol-1dad3d3825",
-      "source": "news",
-      "source_label": "Rest of World",
-      "type": "news_signal",
-      "title": "DJI drones are everywhere. The U.S. may still ban them - Rest of World",
-      "agency": "",
-      "sub_agency": "",
-      "recipient": "",
-      "amount": null,
-      "award_id": null,
-      "posted_date": "Thu, 22 May 2025 07:00:00 GMT",
-      "deadline": null,
-      "naics": null,
-      "set_aside": null,
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1vazdtVjc5T2FXVHVrNTFObHZpRDhlRXdTWGJtREp6OHllc3UwT2dIZE9WZlhaZEF3UkFfS1hGQU9SLU03WUEzcU9NajVLSEZyN25aeG1FWkRZUTVFSGtBWERhZw?oc=5",
-      "gray_zone_flag": true,
-      "blue_uas_flag": false,
-      "query": "DJI ban government procurement alternative",
-      "scraped_at": "2026-12-01T10:40:28.512504+00:00"
+      "scraped_at": "2026-12-02T10:40:37.244208+00:00"
     },
     {
       "id": "sol-1ccc75ae24",
@@ -108,7 +45,7 @@
       "gray_zone_flag": true,
       "blue_uas_flag": false,
       "query": "Anzu Robotics government contract",
-      "scraped_at": "2026-12-01T10:40:28.512504+00:00"
+      "scraped_at": "2026-12-02T10:40:37.244208+00:00"
     },
     {
       "id": "sol-96e96fbe76",
@@ -129,28 +66,7 @@
       "gray_zone_flag": true,
       "blue_uas_flag": false,
       "query": "Anzu Robotics government contract",
-      "scraped_at": "2026-12-01T10:40:28.512504+00:00"
-    },
-    {
-      "id": "sol-4a989b3cf9",
-      "source": "news",
-      "source_label": "DroneXL",
-      "type": "news_signal",
-      "title": "Why the \"Pain\" of a DJI Drone Ban Means Lives Lost, Not Just Lost Profits - DroneXL",
-      "agency": "",
-      "sub_agency": "",
-      "recipient": "",
-      "amount": null,
-      "award_id": null,
-      "posted_date": "Sat, 22 Nov 2025 08:00:00 GMT",
-      "deadline": null,
-      "naics": null,
-      "set_aside": null,
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1Ra1RBMlNaWm1nOHBsWWtMd2V3RVJtUE5ERjBaWXdJNG1DZjlwaFpTX1hQYkJpUDhfZkl5Si1EUnBpdlhmanBzbXIta0h5OGl2TWhYWU9mRjVpLVpBYjgwazE0WlQwUzFqcUdMeDhJNHRFbHFJd2lUd3kyc2E2Zw?oc=5",
-      "gray_zone_flag": true,
-      "blue_uas_flag": false,
-      "query": "DJI ban government procurement alternative",
-      "scraped_at": "2026-12-01T10:40:28.512504+00:00"
+      "scraped_at": "2026-12-02T10:40:37.244208+00:00"
     },
     {
       "id": "sol-0947b3c182",
@@ -171,7 +87,7 @@
       "gray_zone_flag": true,
       "blue_uas_flag": false,
       "query": "DJI ban government procurement alternative",
-      "scraped_at": "2026-12-01T10:40:28.512504+00:00"
+      "scraped_at": "2026-12-02T10:40:37.244208+00:00"
     },
     {
       "id": "sol-ca661cc52a",
@@ -192,7 +108,7 @@
       "gray_zone_flag": true,
       "blue_uas_flag": false,
       "query": "DJI ban government procurement alternative",
-      "scraped_at": "2026-12-01T10:40:28.512504+00:00"
+      "scraped_at": "2026-12-02T10:40:37.244208+00:00"
     },
     {
       "id": "sol-52eecf0ec4",
@@ -213,28 +129,7 @@
       "gray_zone_flag": true,
       "blue_uas_flag": false,
       "query": "Anzu Robotics government contract",
-      "scraped_at": "2026-12-01T10:40:28.512504+00:00"
-    },
-    {
-      "id": "sol-79dd7b150e",
-      "source": "news",
-      "source_label": "Tech Times",
-      "type": "news_signal",
-      "title": "Autel EVO Lite Enterprise Firmware Clears FCC; Chinese Law Compels Data Sharing Regardless - Tech Times",
-      "agency": "",
-      "sub_agency": "",
-      "recipient": "",
-      "amount": null,
-      "award_id": null,
-      "posted_date": "Mon, 26 Oct 2026 07:00:00 GMT",
-      "deadline": null,
-      "naics": null,
-      "set_aside": null,
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQTC1FNGJMaXNvMmR4dUM3WUsxaGFCWEt1VjdSbnEtNkZGZlNTSHBZS0swckhSMHVGbFk0bVFzWTk5aDhiQkVYdU91eU5CNWdyeFdOOU5SUWN0RG1WekxDQlY1anFQRy1DMWZRSWxfMTZRYzVRWUNLTVUzUnFhOElpQl9iWWtLeTN5TndmNmJ5MlhBTXlhdlRaZEs0QU5BOENWUjhBcUw1Z0JmY1dMR29KSEtmUmdEU0VmZUc4ME9hajRBT3FBdHJFTU52blMyR1QyY3YteHpjZFJ1ejJh?oc=5",
-      "gray_zone_flag": true,
-      "blue_uas_flag": false,
-      "query": "Autel government purchase law enforcement",
-      "scraped_at": "2026-12-01T10:40:28.512504+00:00"
+      "scraped_at": "2026-12-02T10:40:37.244208+00:00"
     },
     {
       "id": "sol-7ad784c1c0",
@@ -255,7 +150,49 @@
       "gray_zone_flag": true,
       "blue_uas_flag": false,
       "query": "Anzu Robotics government contract",
-      "scraped_at": "2026-12-01T10:40:28.512504+00:00"
+      "scraped_at": "2026-12-02T10:40:37.244208+00:00"
+    },
+    {
+      "id": "sol-a42bbde49c",
+      "source": "news",
+      "source_label": "DroneDJ",
+      "type": "news_signal",
+      "title": "After DJI, US adds drone maker Autel Robotics to trade blacklist - DroneDJ",
+      "agency": "",
+      "sub_agency": "",
+      "recipient": "",
+      "amount": null,
+      "award_id": null,
+      "posted_date": "Mon, 08 Jul 2024 07:00:00 GMT",
+      "deadline": null,
+      "naics": null,
+      "set_aside": null,
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8wUXdzU043OGlOVk0ydWgtbzdvLWtKTlRYTzFDVWpxNk94ZWtOcHh2WHdXeTZYSmh6bEF5TFJPa3paYTVHMm9SNHBFV1VfY0lDUDVvZHpRclFEbEh1RC15c3Y0MmNZaTFnbzhSNnNDZUYwdHM?oc=5",
+      "gray_zone_flag": true,
+      "blue_uas_flag": false,
+      "query": "Autel government purchase law enforcement",
+      "scraped_at": "2026-12-02T10:40:37.244208+00:00"
+    },
+    {
+      "id": "sol-ba6474a3a4",
+      "source": "news",
+      "source_label": "Defense News",
+      "type": "news_signal",
+      "title": "DJI isn\u2019t the only Chinese drone threat to US security. Meet Autel. - Defense News",
+      "agency": "",
+      "sub_agency": "",
+      "recipient": "",
+      "amount": null,
+      "award_id": null,
+      "posted_date": "Fri, 15 Sep 2023 07:00:00 GMT",
+      "deadline": null,
+      "naics": null,
+      "set_aside": null,
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQ05Zb3RCNjBWeXo0eHJiVGtXTC1PeHozblFUclBKTnp3dEY4Rk9ieWQzcUNCTi0zRWFoVk5IRURmT2R1T2hndkx0Y0RDQ05fLUFjQ1R0UUZRMk5oR0I2Ny0wUDMtS25YSXRBclNucF83MkJsa25RY3QxNU9YOTJDSEthZWdjMi0zRkFOMEtDRzJrd3B0WGk3WWI1MlRWNzNESldmdWZGSEFoSWQ1Ymhpd29n?oc=5",
+      "gray_zone_flag": true,
+      "blue_uas_flag": false,
+      "query": "Autel government purchase law enforcement",
+      "scraped_at": "2026-12-02T10:40:37.244208+00:00"
     },
     {
       "id": "sol-bd15e585c7",
@@ -276,14 +213,14 @@
       "gray_zone_flag": true,
       "blue_uas_flag": true,
       "query": "Anzu Robotics government contract",
-      "scraped_at": "2026-12-01T10:40:28.512504+00:00"
+      "scraped_at": "2026-12-02T10:40:37.244208+00:00"
     }
   ],
   "vendors_flagged": [
-    "autel",
     "anzu robotics",
-    "anzu",
+    "autel",
     "dji",
+    "anzu",
     "autel robotics"
   ]
 }
