@@ -8,9 +8,11 @@ on:
     branches: [main]
     paths:
       - .github/workflows/evidence-review.yml
+      - scripts/check_sources.py
       - scripts/maintain_handbook.py
       - scripts/package_maintenance.py
       - handbook_builder/maintenance.py
+      - data/evidence.json
       - data/maintenance-config.json
 
 permissions:

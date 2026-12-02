@@ -12,6 +12,12 @@ from scripts import maintain_handbook, package_maintenance, run_autonomous_evide
 
 
 class IndependentUpkeepTests(unittest.TestCase):
+    def test_public_review_runs_when_source_monitor_inputs_change(self):
+        workflow = (Path(__file__).resolve().parents[1] / '.github/workflows/evidence-review.yml').read_text()
+        push_paths = workflow.split('    paths:', 1)[1].split('\n\npermissions:', 1)[0]
+        self.assertIn('scripts/check_sources.py', push_paths)
+        self.assertIn('data/evidence.json', push_paths)
+
     def test_private_recovery_precedes_publication_and_cannot_dispatch(self):
         workflow=(Path(__file__).resolve().parents[1]/'.github/workflows/evidence-facts.yml').read_text()
         prepare=workflow.split('\n  prepare:',1)[1].split('\n  validate:',1)[0]

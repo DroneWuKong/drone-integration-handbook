@@ -11,6 +11,7 @@ The non-renewing research trial remains expired (2026-10-16). It has 46 lifetime
 - Source-monitor tasks now resolve a prior `source-unavailable` incident after a successful retrieval and resolve `verification-due` only after the versioned evidence registry advances the source review date. Content-change tasks remain open for review. Previously, cleared transient conditions stayed in the queue indefinitely.
 - The NXP i.MX 95 citation retains its original public landing-page link, while monitoring can use NXP's HTTPS data-sheet portal, which is less dependent on product-page routing. Switching monitored bytes opens a content-change review; it does not advance the factual review date. A proposed alternate ST route succeeded locally but still timed out on the GitHub-hosted production runner, so it was removed instead of claiming a repair that was not reproduced in production.
 - Emerging-project discovery now requires an explicit UAS, flight, autopilot or navigation anchor after the broad query match. A generic GStreamer robotic-arm console can no longer displace a drone-relevant project merely because it is recently active.
+- Changes to the source checker or evidence registry now trigger the public evidence-review workflow. Previously, those two inputs could merge without immediately exercising the hosted source monitor, leaving production-only routing failures to the next nightly run.
 
 ## Current primary-source review
 
