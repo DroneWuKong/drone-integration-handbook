@@ -123,6 +123,7 @@ def main():
             'error':source_state.get('sources',{}).get(s['id'],{}).get('error'),
             'http_status':source_state.get('sources',{}).get(s['id'],{}).get('http_status'),
             'last_success':source_state.get('sources',{}).get(s['id'],{}).get('last_success'),
+            'monitored_url':source_state.get('sources',{}).get(s['id'],{}).get('monitored_url'),
             'due':(date.fromisoformat(s['accessed'])+timedelta(days=s.get('review_days',365))).isoformat()}
             for s in read(ROOT/'data/evidence.json',{})['sources']]
         json_write(ROOT/'data/update-status.json',status)

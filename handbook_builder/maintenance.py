@@ -25,6 +25,7 @@ WATCH_PATH = "field/update-status.md"
 EMERGING_PATH = "integration/emerging-technology-watch.md"
 ADDITIONS_PATH = "integration/repository-updates.md"
 BLOCKED = re.compile(r"\b(weapon|ordnance|intercept|targeting|explosive|elint|jammer|electronic.attack|identification.defeat)\b", re.I)
+UAS_RELEVANCE = re.compile(r"\b(mavlink|dronecan|drone|uav|uas|fpv|flight|autopilot|px4|ardupilot|betaflight|slam|odometry|vio)\b", re.I)
 CONTENT_ROOTS = {"fundamentals", "firmware", "field", "integration", "components", "platforms", "autonomy", "appendices"}
 
 def json_write(path: Path, value):
@@ -183,6 +184,10 @@ def emerging_watch(config, reader, today, previous=None):
                 name = item["full_name"]
                 if item.get("private") or item.get("archived") or not item.get('description') or not item.get('language') or not item.get('size') or BLOCKED.search(name + " " + str(item.get("description", ""))): continue
                 if not re.search(r'mavlink|dronecan|telemetry|simulation|slam|odometry|vio|gstreamer|firmware|px4|ardupilot|betaflight|drone',item['description'],re.I):continue
+                # Broad robotics/GStreamer searches are useful discovery inputs,
+                # but generic robot-arm and web-console projects are not UAS
+                # watchlist candidates without an aviation/navigation anchor.
+                if not UAS_RELEVANCE.search(item['description']):continue
                 if not re.fullmatch(r"[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+", name): continue
                 entry = {"repository": name, "url": "https://github.com/" + name,
                     "description": plain(item.get("description") or "No project description"),
