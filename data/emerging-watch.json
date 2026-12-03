@@ -1,47 +1,187 @@
 {
   "schema_version": 1,
-  "checked": "2026-12-02",
-  "next_check": "2026-12-09",
+  "checked": "2026-12-03",
+  "next_check": "2026-12-10",
   "projects": [
     {
-      "repository": "fonneyx/autonomous-drone-vision",
-      "url": "https://github.com/fonneyx/autonomous-drone-vision",
-      "description": "Ground station for ArduPilot drones: follows a selected target at a safe distance, avoids obstacles, records every flight. Early development.",
-      "created": "2026-10-02T13:15:44Z",
-      "pushed": "2026-12-02T14:12:53Z",
-      "license": "NOASSERTION",
-      "stars": 1,
+      "repository": "rizwanuddin/drone-companion",
+      "url": "https://github.com/rizwanuddin/drone-companion",
+      "description": "C++ companion-computer software for an ArduPilot quadcopter: MAVLink telemetry over UDP (SITL) and serial (flight controller), built for Raspberry Pi with Docker.",
+      "created": "2026-11-09T06:45:48Z",
+      "pushed": "2026-12-03T03:03:01Z",
+      "license": "unknown",
+      "stars": 0,
       "matched_queries": [
         "topic:mavlink created:>={created_after}"
       ],
       "status": "watch-only; capability unverified",
-      "checked": "2026-12-02",
+      "checked": "2026-12-03",
       "release": null,
       "released": null,
-      "preview": "models",
+      "preview": null,
       "release_status": "no-published-release",
-      "release_checked": "2026-12-02",
-      "release_observed": "2026-12-02"
+      "release_checked": "2026-12-03",
+      "release_observed": "2026-12-03"
+    },
+    {
+      "repository": "formiat/px4-ros2-drone-nav",
+      "url": "https://github.com/formiat/px4-ros2-drone-nav",
+      "description": "Autonomous UAV navigation in GNSS-denied indoor spaces with no prior map: stereo VIO (MSCKF) and lidar-inertial odometry with map-based relocalization (SLAM), 3D occupancy mapping, D* Lite path planning and GPU MPPI obstacle avoidance. PX4 + ROS 2 + Gazebo SITL, DARPA SubT Urban.",
+      "created": "2026-07-06T00:14:21Z",
+      "pushed": "2026-12-03T02:18:54Z",
+      "license": "MIT",
+      "stars": 176,
+      "matched_queries": [
+        "topic:visual-inertial-odometry"
+      ],
+      "status": "watch-only; capability unverified",
+      "checked": "2026-12-03",
+      "release": "v0.8.0",
+      "released": "2026-11-20",
+      "preview": null,
+      "release_status": "observed",
+      "release_checked": "2026-12-03",
+      "release_observed": "2026-12-03"
+    },
+    {
+      "repository": "VOLTEKOVER/OmniRID-Universal-Drone-ID",
+      "url": "https://github.com/VOLTEKOVER/OmniRID-Universal-Drone-ID",
+      "description": "OmniRID — A universal, hardware-agnostic drone identification transmitter, built in Rust. Any protocol in, any protocol out.Input drivers read GPS/telemetry from any flight controller protocol (MAVLink, MSP, NMEA, DroneCAN...). Output drivers broadcast via any RID standard (ASTM F3411, EU ASD-STAN, China's GB42590-2023(to-do), or future ones)",
+      "created": "2026-06-05T10:27:12Z",
+      "pushed": "2026-12-03T02:16:49Z",
+      "license": "AGPL-3.0",
+      "stars": 0,
+      "matched_queries": [
+        "topic:dronecan"
+      ],
+      "status": "watch-only; capability unverified",
+      "checked": "2026-12-03",
+      "release": null,
+      "released": null,
+      "preview": null,
+      "release_status": "no-published-release",
+      "release_checked": "2026-12-03",
+      "release_observed": "2026-12-03"
     },
     {
       "repository": "rsasaki0109/visloc-rs",
       "url": "https://github.com/rsasaki0109/visloc-rs",
       "description": "SfM, MVS, visual-inertial SLAM, 3D Gaussian Splatting and map-based localization in Rust",
       "created": "2026-05-05T02:35:57Z",
-      "pushed": "2026-12-02T13:17:51Z",
+      "pushed": "2026-12-03T02:14:59Z",
       "license": "NOASSERTION",
-      "stars": 306,
+      "stars": 317,
       "matched_queries": [
         "topic:visual-inertial-odometry"
       ],
       "status": "watch-only; capability unverified",
-      "checked": "2026-12-02",
+      "checked": "2026-12-03",
       "release": "v0.5.0",
       "released": "2026-11-24",
       "preview": null,
       "release_status": "observed",
-      "release_checked": "2026-12-02",
-      "release_observed": "2026-12-02"
+      "release_checked": "2026-12-03",
+      "release_observed": "2026-12-03"
+    },
+    {
+      "repository": "hammerill/libfpv",
+      "url": "https://github.com/hammerill/libfpv",
+      "description": "FPV drone in any game.",
+      "created": "2026-10-12T18:59:51Z",
+      "pushed": "2026-12-03T00:13:37Z",
+      "license": "GPL-3.0",
+      "stars": 80,
+      "matched_queries": [
+        "topic:drone topic:simulation created:>={created_after}"
+      ],
+      "status": "watch-only; capability unverified",
+      "checked": "2026-12-03",
+      "release": "v1.2.3",
+      "released": "2026-12-03",
+      "preview": null,
+      "release_status": "observed",
+      "release_checked": "2026-12-03",
+      "release_observed": "2026-12-03"
+    },
+    {
+      "repository": "samyoon727ca/firmware-security-research",
+      "url": "https://github.com/samyoon727ca/firmware-security-research",
+      "description": "Firmware security research on public targets: patch-diff case studies of router command injection (DrayTek and D-Link n-days), a reusable triage, diff and report toolchain, and a MAVLink security test harness for PX4/ArduPilot SITL.",
+      "created": "2026-09-10T11:43:09Z",
+      "pushed": "2026-12-02T23:57:24Z",
+      "license": "MIT",
+      "stars": 0,
+      "matched_queries": [
+        "topic:mavlink created:>={created_after}"
+      ],
+      "status": "watch-only; capability unverified",
+      "checked": "2026-12-03",
+      "release": null,
+      "released": null,
+      "preview": null,
+      "release_status": "no-published-release",
+      "release_checked": "2026-12-03",
+      "release_observed": "2026-12-03"
+    },
+    {
+      "repository": "DavidAlpert11/SignalViewer",
+      "url": "https://github.com/DavidAlpert11/SignalViewer",
+      "description": "Offline engineering data analysis & validation workbench for any time-series data – compare runs, find what changed, check limits in CI, sweep parameters, report. CSV, Parquet, HDF5, MATLAB, ROS 2, CAN, PX4, ArduPilot.",
+      "created": "2026-10-11T19:22:58Z",
+      "pushed": "2026-12-02T22:30:40Z",
+      "license": "MIT",
+      "stars": 4,
+      "matched_queries": [
+        "topic:mavlink created:>={created_after}"
+      ],
+      "status": "watch-only; capability unverified",
+      "checked": "2026-12-03",
+      "release": "v1.43.0",
+      "released": "2026-12-02",
+      "preview": null,
+      "release_status": "observed",
+      "release_checked": "2026-12-03",
+      "release_observed": "2026-12-03"
+    },
+    {
+      "repository": "breuerpeter/nexus",
+      "url": "https://github.com/breuerpeter/nexus",
+      "description": "Flight stack simulation with Newton",
+      "created": "2026-09-17T19:27:43Z",
+      "pushed": "2026-12-02T21:40:06Z",
+      "license": "Apache-2.0",
+      "stars": 5,
+      "matched_queries": [
+        "topic:drone topic:simulation created:>={created_after}"
+      ],
+      "status": "watch-only; capability unverified",
+      "checked": "2026-12-03",
+      "release": "nexus-uav-v0.12.0",
+      "released": "2026-11-24",
+      "preview": null,
+      "release_status": "observed",
+      "release_checked": "2026-12-03",
+      "release_observed": "2026-12-03"
+    },
+    {
+      "repository": "Armanasq/robot-state-estimation-studies",
+      "url": "https://github.com/Armanasq/robot-state-estimation-studies",
+      "description": "Independent evaluations of robot state-estimation, VIO, odometry and mapping methods (TartanGround, KITTI) and a ROS 2 Unitree Go2 navigation simulation",
+      "created": "2026-11-27T17:30:55Z",
+      "pushed": "2026-12-02T19:08:11Z",
+      "license": "MIT",
+      "stars": 0,
+      "matched_queries": [
+        "topic:visual-inertial-odometry"
+      ],
+      "status": "watch-only; capability unverified",
+      "checked": "2026-12-03",
+      "release": null,
+      "released": null,
+      "preview": null,
+      "release_status": "no-published-release",
+      "release_checked": "2026-12-03",
+      "release_observed": "2026-12-03"
     },
     {
       "repository": "BeyondRobotix/Arduino-DroneCAN",
@@ -55,153 +195,13 @@
         "topic:dronecan"
       ],
       "status": "watch-only; capability unverified",
-      "checked": "2026-12-02",
+      "checked": "2026-12-03",
       "release": "2.1.0",
       "released": "2026-08-04",
       "preview": null,
       "release_status": "observed",
-      "release_checked": "2026-12-02",
-      "release_observed": "2026-12-02"
-    },
-    {
-      "repository": "Xarin94/Corv-GCS",
-      "url": "https://github.com/Xarin94/Corv-GCS",
-      "description": "3D ground control station for ArduPilot (Copter, Plane, Rover, Sub/ROV), INAV and Betaflight — terrain, mission planning, radio link coverage, navigation without GPS. Windows & Linux.",
-      "created": "2026-03-13T17:02:30Z",
-      "pushed": "2026-12-02T12:51:16Z",
-      "license": "Apache-2.0",
-      "stars": 12,
-      "matched_queries": [
-        "topic:mavlink created:>={created_after}"
-      ],
-      "status": "watch-only; capability unverified",
-      "checked": "2026-12-02",
-      "release": "v2.1.1",
-      "released": "2026-12-01",
-      "preview": null,
-      "release_status": "observed",
-      "release_checked": "2026-12-02",
-      "release_observed": "2026-12-02"
-    },
-    {
-      "repository": "kornia/kornia-slam",
-      "url": "https://github.com/kornia/kornia-slam",
-      "description": "Real-time visual-inertial SLAM in Rust, built on kornia-rs.",
-      "created": "2025-01-20T22:47:57Z",
-      "pushed": "2026-12-02T12:41:41Z",
-      "license": "Apache-2.0",
-      "stars": 116,
-      "matched_queries": [
-        "topic:visual-inertial-odometry"
-      ],
-      "status": "watch-only; capability unverified",
-      "checked": "2026-12-02",
-      "release": "v0.1.0",
-      "released": "2026-09-27",
-      "preview": null,
-      "release_status": "observed",
-      "release_checked": "2026-12-02",
-      "release_observed": "2026-12-02"
-    },
-    {
-      "repository": "L-X-Yao/arduscope",
-      "url": "https://github.com/L-X-Yao/arduscope",
-      "description": "ArduPilot .BIN flight log diagnostic tool — turns 'it flies bad' into 'change this parameter'",
-      "created": "2026-11-11T13:05:24Z",
-      "pushed": "2026-12-02T12:24:13Z",
-      "license": "MIT",
-      "stars": 0,
-      "matched_queries": [
-        "topic:mavlink created:>={created_after}"
-      ],
-      "status": "watch-only; capability unverified",
-      "checked": "2026-12-02",
-      "release": "v0.16.0",
-      "released": "2026-12-02",
-      "preview": null,
-      "release_status": "observed",
-      "release_checked": "2026-12-02",
-      "release_observed": "2026-12-02"
-    },
-    {
-      "repository": "RickyWu18/plotjuggler-drone",
-      "url": "https://github.com/RickyWu18/plotjuggler-drone",
-      "description": "Unofficial PlotJuggler plugins for drone flight analysis and visualization: ArduPilot log and MAVLink streaming",
-      "created": "2026-05-22T02:15:19Z",
-      "pushed": "2026-12-02T12:17:50Z",
-      "license": "MIT",
-      "stars": 2,
-      "matched_queries": [
-        "topic:mavlink created:>={created_after}"
-      ],
-      "status": "watch-only; capability unverified",
-      "checked": "2026-12-02",
-      "release": "data_load_ardupilot/v1.3.0",
-      "released": "2026-11-29",
-      "preview": null,
-      "release_status": "observed",
-      "release_checked": "2026-12-02",
-      "release_observed": "2026-12-02"
-    },
-    {
-      "repository": "hammerill/libfpv",
-      "url": "https://github.com/hammerill/libfpv",
-      "description": "FPV drone in any game.",
-      "created": "2026-10-12T18:59:51Z",
-      "pushed": "2026-12-02T08:48:30Z",
-      "license": "GPL-3.0",
-      "stars": 80,
-      "matched_queries": [
-        "topic:drone topic:simulation created:>={created_after}"
-      ],
-      "status": "watch-only; capability unverified",
-      "checked": "2026-12-02",
-      "release": "v1.2.2",
-      "released": "2026-12-01",
-      "preview": null,
-      "release_status": "observed",
-      "release_checked": "2026-12-02",
-      "release_observed": "2026-12-02"
-    },
-    {
-      "repository": "yujiaran520/FW-VIG-FUSION",
-      "url": "https://github.com/yujiaran520/FW-VIG-FUSION",
-      "description": "FW-VIG-FUSION v0.4: ROS 2 Humble/CUDA flapping-wing visual-inertial odometry, map matching and asynchronous UKF fusion. Includes a 352-run FWAF-VID VIO ablation.",
-      "created": "2026-09-15T10:42:21Z",
-      "pushed": "2026-12-02T07:44:19Z",
-      "license": "GPL-3.0",
-      "stars": 0,
-      "matched_queries": [
-        "topic:visual-inertial-odometry"
-      ],
-      "status": "watch-only; capability unverified",
-      "checked": "2026-12-02",
-      "release": null,
-      "released": null,
-      "preview": null,
-      "release_status": "no-published-release",
-      "release_checked": "2026-12-02",
-      "release_observed": "2026-12-02"
-    },
-    {
-      "repository": "formiat/px4-ros2-drone-nav",
-      "url": "https://github.com/formiat/px4-ros2-drone-nav",
-      "description": "Autonomous UAV navigation in GNSS-denied indoor spaces with no prior map: stereo VIO (MSCKF) and lidar-inertial odometry with map-based relocalization (SLAM), 3D occupancy mapping, D* Lite path planning and GPU MPPI obstacle avoidance. PX4 + ROS 2 + Gazebo SITL, DARPA SubT Urban.",
-      "created": "2026-07-06T00:14:21Z",
-      "pushed": "2026-12-02T06:56:01Z",
-      "license": "MIT",
-      "stars": 176,
-      "matched_queries": [
-        "topic:visual-inertial-odometry"
-      ],
-      "status": "watch-only; capability unverified",
-      "checked": "2026-12-02",
-      "release": "v0.8.0",
-      "released": "2026-11-20",
-      "preview": null,
-      "release_status": "observed",
-      "release_checked": "2026-12-02",
-      "release_observed": "2026-12-02"
+      "release_checked": "2026-12-03",
+      "release_observed": "2026-12-03"
     },
     {
       "repository": "RoverRobotics/rover_land",
@@ -215,33 +215,33 @@
         "topic:drone topic:simulation created:>={created_after}"
       ],
       "status": "watch-only; capability unverified",
-      "checked": "2026-12-02",
+      "checked": "2026-12-03",
       "release": null,
       "released": null,
       "preview": null,
       "release_status": "no-published-release",
-      "release_checked": "2026-12-02",
-      "release_observed": "2026-12-02"
+      "release_checked": "2026-12-03",
+      "release_observed": "2026-12-03"
     },
     {
-      "repository": "breuerpeter/nexus",
-      "url": "https://github.com/breuerpeter/nexus",
-      "description": "Flight stack simulation with Newton",
-      "created": "2026-09-17T19:27:43Z",
-      "pushed": "2026-12-02T00:43:06Z",
+      "repository": "alireza787b/PixEagle",
+      "url": "https://github.com/alireza787b/PixEagle",
+      "description": "Computer vision, object tracking, and target following for PX4 drones using OpenCV, YOLO, MAVSDK, MAVLink, and a real-time web dashboard",
+      "created": "2024-02-16T09:43:16Z",
+      "pushed": "2026-12-01T03:30:41Z",
       "license": "Apache-2.0",
-      "stars": 5,
+      "stars": 82,
       "matched_queries": [
-        "topic:drone topic:simulation created:>={created_after}"
+        "topic:gstreamer topic:robotics"
       ],
       "status": "watch-only; capability unverified",
-      "checked": "2026-12-02",
-      "release": "nexus-uav-v0.12.0",
+      "checked": "2026-12-03",
+      "release": "v7.6.1",
       "released": "2026-11-24",
-      "preview": null,
+      "preview": "v7.6.0-rc.4",
       "release_status": "observed",
-      "release_checked": "2026-12-02",
-      "release_observed": "2026-12-02"
+      "release_checked": "2026-12-03",
+      "release_observed": "2026-12-03"
     }
   ],
   "errors": []
