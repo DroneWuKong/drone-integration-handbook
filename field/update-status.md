@@ -6,7 +6,7 @@ Last checked: **2026-12-09 UTC**. Version matches establish metadata only; they 
 |---|---|---|---|---|---|---|
 | [ArduCopter](https://github.com/ArduPilot/ardupilot/releases/tag/Copter-4.7.3) | Copter-4.7.1 | Copter-4.7.3 / 2026-11-19 | none observed | check-section | [rtk-ppk-gps-integration](../components/rtk-ppk-gps-integration.md), [mavlink-protocol](../firmware/mavlink-protocol.md), [lidar-rangefinders](../components/lidar-rangefinders.md) | 2026-12-16 |
 | [Betaflight](https://github.com/betaflight/betaflight/releases/tag/2026.12.1) | 2025.12.0 | 2026.12.1 / 2026-12-02 | 2026.6.0-rc3 | check-section | [four-firmwares](../firmware/four-firmwares.md), [preflight](../field/preflight.md) | 2026-12-16 |
-| [Betaflight App](https://github.com/betaflight/betaflight-configurator/releases/tag/2026.12.1) | 2025.12.1 | 2026.12.1 / 2026-12-02 | 2026.6.0-RC3 | unavailable | [four-firmwares](../firmware/four-firmwares.md), [backup-upgrade-recovery](../firmware/backup-upgrade-recovery.md) | 2026-12-16 |
+| [Betaflight App](https://github.com/betaflight/betaflight-app/releases/tag/2026.12.1) | 2025.12.1 | 2026.12.1 / 2026-12-02 | 2026.6.0-RC3 | check-section | [four-firmwares](../firmware/four-firmwares.md), [backup-upgrade-recovery](../firmware/backup-upgrade-recovery.md) | 2026-12-16 |
 | [PX4](https://github.com/PX4/PX4-Autopilot/releases/tag/v1.18.0) | v1.17.0 | v1.18.0 / 2026-11-24 | v1.18.0-rc3 | check-section | [onboard-ai-control](../autonomy/onboard-ai-control.md), [secure-multiclient-telemetry](../integration/secure-multiclient-telemetry.md) | 2026-12-16 |
 | [INAV](https://github.com/iNavFlight/inav/releases/tag/9.1.0) | not version-pinned | 9.1.0 / 2026-07-09 | 10.0.0-rc2 | check-section | [four-firmwares](../firmware/four-firmwares.md), [msp-protocol](../firmware/msp-protocol.md) | 2026-12-16 |
 | [OpenHD](https://github.com/OpenHD/OpenHD/releases/tag/v2.6.0) | not version-pinned | v2.6.0 / 2024-05-24 | v2.5.0-beta3 | check-section | [openhd-implementation-guide](../components/openhd-implementation-guide.md), [comms-datalinks](../components/comms-datalinks.md) | 2026-12-16 |
@@ -29,13 +29,15 @@ See [emerging projects](../integration/emerging-technology-watch.md) and [reposi
 
 These links are research leads, not approval to upgrade. Covered versions and factual verification dates remain unchanged until the independent exact-statement gate passes.
 - ArduCopter: covered Copter-4.7.1; observed stable Copter-4.7.3. [source 1](https://github.com/ArduPilot/ardupilot/blob/Copter-4.7.3/ArduCopter/ReleaseNotes.txt)
+- Betaflight: covered 2025.12.0; observed stable 2026.12.1. [source 1](https://betaflight.com/docs/wiki/release/Betaflight-2026-12-Release-Notes)
+- Betaflight App: covered 2025.12.1; observed stable 2026.12.1. [source 1](https://betaflight.com/docs/wiki/release/Betaflight-2026-12-Release-Notes), [source 2](https://github.com/betaflight/betaflight-app/releases/tag/2026.12.1)
 - PX4: covered v1.17.0; observed stable v1.18.0. [source 1](https://docs.px4.io/v1.18/en/releases/1.18), [source 2](https://docs.px4.io/v1.17/en/flight_modes/offboard)
 
 ## Related repository discovery
 
 | Repository | Observed revision | Last push | Check attempted | Status |
 |---|---|---|---|---|
-| [DroneWuKong/droneclear_Forge](https://github.com/DroneWuKong/droneclear_Forge) | a790d8f41831 | 2026-12-08 | 2026-12-09 | observed |
+| [DroneWuKong/droneclear_Forge](https://github.com/DroneWuKong/droneclear_Forge) | a7a3ee2d3821 | 2026-12-09 | 2026-12-09 | observed |
 | [DroneWuKong/forge-data](https://github.com/DroneWuKong/forge-data) | 3041642fdca3 | 2026-10-04 | 2026-12-09 | observed |
 | [DroneWuKong/MultiProtocol-UAS-TAK-Bridge](https://github.com/DroneWuKong/MultiProtocol-UAS-TAK-Bridge) | c74a271057b5 | 2026-11-25 | 2026-12-09 | observed |
 | [DroneWuKong/Orqa_H7_PX4_Ports](https://github.com/DroneWuKong/Orqa_H7_PX4_Ports) | 84d228c63dc8 | 2026-10-24 | 2026-12-09 | observed |
@@ -44,9 +46,9 @@ These links are research leads, not approval to upgrade. Covered versions and fa
 | [DroneWuKong/Orqa_Betaflight_Ports](https://github.com/DroneWuKong/Orqa_Betaflight_Ports) | b868a56f4392 | 2026-12-07 | 2026-12-09 | observed |
 | [DroneWuKong/Orqa_ArduPilot_Ports](https://github.com/DroneWuKong/Orqa_ArduPilot_Ports) | b86bbcfa77be | 2026-11-24 | 2026-12-09 | observed |
 | [DroneWuKong/betaflight-improvements](https://github.com/DroneWuKong/betaflight-improvements) | 48f0c9a3f37c | 2026-10-23 | 2026-12-09 | observed |
-| [sfwa/dronecan](https://github.com/sfwa/dronecan) | 1fab06c55587 | 2026-12-09 | 2026-12-09 | observed |
-| [rizwanuddin/drone-companion](https://github.com/rizwanuddin/drone-companion) | 5991a5ece88c | 2026-12-09 | 2026-12-09 | observed |
-| [DavidAlpert11/SignalViewer](https://github.com/DavidAlpert11/SignalViewer) | 0d67311e322e | 2026-12-09 | 2026-12-09 | observed |
+| [formiat/px4-ros2-drone-nav](https://github.com/formiat/px4-ros2-drone-nav) | 6201a87a9e11 | 2026-12-09 | 2026-12-09 | observed |
+| [DavidAlpert11/SignalViewer](https://github.com/DavidAlpert11/SignalViewer) | 1a644f28f7e8 | 2026-12-09 | 2026-12-09 | observed |
+| [alexnieves-cs/frontier-fly](https://github.com/alexnieves-cs/frontier-fly) | 87e5da1f2577 | 2026-12-09 | 2026-12-09 | observed |
 
 ## Source checks and review dates
 

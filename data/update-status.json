@@ -34,6 +34,9 @@
         "firmware/four-firmwares.md",
         "field/preflight.md"
       ],
+      "review_urls": [
+        "https://betaflight.com/docs/wiki/release/Betaflight-2026-12-Release-Notes"
+      ],
       "checked": "2026-12-09",
       "next_check": "2026-12-16",
       "latest": "2026.12.1",
@@ -45,22 +48,25 @@
     },
     {
       "id": "Betaflight App",
-      "repository": "betaflight/betaflight-configurator",
+      "repository": "betaflight/betaflight-app",
       "covered": "2025.12.1",
       "check_days": 7,
       "sections": [
         "firmware/four-firmwares.md",
         "firmware/backup-upgrade-recovery.md"
       ],
+      "review_urls": [
+        "https://betaflight.com/docs/wiki/release/Betaflight-2026-12-Release-Notes",
+        "https://github.com/betaflight/betaflight-app/releases/tag/2026.12.1"
+      ],
       "checked": "2026-12-09",
       "next_check": "2026-12-16",
       "latest": "2026.12.1",
       "released": "2026-12-02",
-      "url": "https://github.com/betaflight/betaflight-configurator/releases/tag/2026.12.1",
+      "url": "https://github.com/betaflight/betaflight-app/releases/tag/2026.12.1",
       "preview": "2026.6.0-RC3",
       "preview_released": "2026-07-23",
-      "status": "unavailable",
-      "error": "ValueError"
+      "status": "check-section"
     },
     {
       "id": "PX4",
@@ -159,8 +165,8 @@
   "repositories": [
     {
       "repository": "DroneWuKong/droneclear_Forge",
-      "revision": "a790d8f418317225efb99c55bfbc53278d4bba58",
-      "pushed": "2026-12-08T13:30:43Z",
+      "revision": "a7a3ee2d3821c4972eb3fdf4ed50219a6309f3a5",
+      "pushed": "2026-12-09T13:35:39Z",
       "checked": "2026-12-09",
       "status": "observed"
     },
@@ -221,23 +227,23 @@
       "status": "observed"
     },
     {
-      "repository": "sfwa/dronecan",
-      "revision": "1fab06c55587dc60fff9d6ed51897ffd383463ba",
-      "pushed": "2026-12-09T03:13:03Z",
-      "checked": "2026-12-09",
-      "status": "observed"
-    },
-    {
-      "repository": "rizwanuddin/drone-companion",
-      "revision": "5991a5ece88ca9719a740a7171fd6c64ae774fd2",
-      "pushed": "2026-12-09T03:11:44Z",
+      "repository": "formiat/px4-ros2-drone-nav",
+      "revision": "6201a87a9e11cb7033ae9b9dd1edce786daa4fd4",
+      "pushed": "2026-12-09T14:38:30Z",
       "checked": "2026-12-09",
       "status": "observed"
     },
     {
       "repository": "DavidAlpert11/SignalViewer",
-      "revision": "0d67311e322ee4f6b53980886bb9d29b121568b0",
-      "pushed": "2026-12-09T03:02:51Z",
+      "revision": "1a644f28f7e8bb6aeabb025e774b2c0f179c21f2",
+      "pushed": "2026-12-09T14:34:30Z",
+      "checked": "2026-12-09",
+      "status": "observed"
+    },
+    {
+      "repository": "alexnieves-cs/frontier-fly",
+      "revision": "87e5da1f2577ea4f8488d0b280ec52c31f8e8e64",
+      "pushed": "2026-12-09T14:06:33Z",
       "checked": "2026-12-09",
       "status": "observed"
     }
