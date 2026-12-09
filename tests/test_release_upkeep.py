@@ -1,5 +1,7 @@
+import json
 import unittest
 from datetime import date, datetime, timezone
+from pathlib import Path
 from unittest.mock import patch
 from zoneinfo import ZoneInfo
 
@@ -8,6 +10,16 @@ from handbook_builder.maintenance import (GitHubResponseTooLarge, emerging_watch
 
 
 class ReleaseUpkeepTests(unittest.TestCase):
+    def test_betaflight_app_uses_canonical_repository_and_primary_review_sources(self):
+        config = json.loads((Path(__file__).resolve().parents[1] / 'data/maintenance-config.json').read_text())
+        rows = {row['id']: row for row in config['releases']}
+        self.assertEqual(rows['Betaflight App']['repository'], 'betaflight/betaflight-app')
+        for name in ('Betaflight', 'Betaflight App'):
+            self.assertIn('https://betaflight.com/docs/wiki/release/Betaflight-2026-12-Release-Notes',
+                          rows[name]['review_urls'])
+        self.assertIn('https://github.com/betaflight/betaflight-app/releases/tag/2026.12.1',
+                      rows['Betaflight App']['review_urls'])
+
     def test_oversized_feed_pages_the_same_history_and_finds_late_prefix(self):
         rows = [{'tag_name': 'Plane-' + str(i), 'published_at': '2026-10-01T00:00:00Z',
                  'html_url': 'https://github.com/example/repo/releases', 'assets': ['unused']}

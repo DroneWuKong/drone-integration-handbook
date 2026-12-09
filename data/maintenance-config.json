@@ -24,16 +24,23 @@
       "sections": [
         "firmware/four-firmwares.md",
         "field/preflight.md"
+      ],
+      "review_urls": [
+        "https://betaflight.com/docs/wiki/release/Betaflight-2026-12-Release-Notes"
       ]
     },
     {
       "id": "Betaflight App",
-      "repository": "betaflight/betaflight-configurator",
+      "repository": "betaflight/betaflight-app",
       "covered": "2025.12.1",
       "check_days": 7,
       "sections": [
         "firmware/four-firmwares.md",
         "firmware/backup-upgrade-recovery.md"
+      ],
+      "review_urls": [
+        "https://betaflight.com/docs/wiki/release/Betaflight-2026-12-Release-Notes",
+        "https://github.com/betaflight/betaflight-app/releases/tag/2026.12.1"
       ]
     },
     {
