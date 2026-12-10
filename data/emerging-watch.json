@@ -1,127 +1,147 @@
 {
   "schema_version": 1,
-  "checked": "2026-12-09",
-  "next_check": "2026-12-16",
+  "checked": "2026-12-10",
+  "next_check": "2026-12-17",
   "projects": [
-    {
-      "repository": "formiat/px4-ros2-drone-nav",
-      "url": "https://github.com/formiat/px4-ros2-drone-nav",
-      "description": "Autonomous UAV navigation in GNSS-denied indoor spaces with no prior map: stereo VIO (MSCKF) and lidar-inertial odometry with map-based relocalization (SLAM), 3D occupancy mapping, D* Lite path planning and GPU MPPI obstacle avoidance. PX4 + ROS 2 + Gazebo SITL, DARPA SubT Urban.",
-      "created": "2026-07-06T00:14:21Z",
-      "pushed": "2026-12-09T14:38:30Z",
-      "license": "MIT",
-      "stars": 179,
-      "matched_queries": [
-        "topic:visual-inertial-odometry"
-      ],
-      "status": "watch-only; capability unverified",
-      "checked": "2026-12-09",
-      "release": "v0.9.0",
-      "released": "2026-12-06",
-      "preview": null,
-      "release_status": "observed",
-      "release_checked": "2026-12-09",
-      "release_observed": "2026-12-09"
-    },
     {
       "repository": "DavidAlpert11/SignalViewer",
       "url": "https://github.com/DavidAlpert11/SignalViewer",
       "description": "Offline engineering data analysis & validation workbench for any time-series data – compare runs, find what changed, check limits in CI, sweep parameters, report. CSV, Parquet, HDF5, MATLAB, ROS 2, CAN, PX4, ArduPilot.",
       "created": "2026-10-11T19:22:58Z",
-      "pushed": "2026-12-09T14:34:30Z",
+      "pushed": "2026-12-10T02:45:25Z",
       "license": "MIT",
       "stars": 4,
       "matched_queries": [
         "topic:mavlink created:>={created_after}"
       ],
       "status": "watch-only; capability unverified",
-      "checked": "2026-12-09",
+      "checked": "2026-12-10",
       "release": "v1.48.0",
       "released": "2026-12-08",
       "preview": null,
       "release_status": "observed",
-      "release_checked": "2026-12-09",
-      "release_observed": "2026-12-09"
+      "release_checked": "2026-12-10",
+      "release_observed": "2026-12-10"
     },
     {
       "repository": "alexnieves-cs/frontier-fly",
       "url": "https://github.com/alexnieves-cs/frontier-fly",
-      "description": "Search-and-rescue drone autopilot that runs in your browser. It searches buildings on its own sensors, with honest benchmarks, a failure atlas and a paper. Live demo inside.",
+      "description": "A search-and-rescue drone autopilot that runs in your browser, measured against five published methods on held-out tests.",
       "created": "2026-10-18T17:03:20Z",
-      "pushed": "2026-12-09T14:06:33Z",
+      "pushed": "2026-12-10T02:29:59Z",
       "license": "MIT",
       "stars": 0,
       "matched_queries": [
         "topic:drone topic:simulation created:>={created_after}"
       ],
       "status": "watch-only; capability unverified",
-      "checked": "2026-12-09",
-      "release": "v1.2.0",
-      "released": "2026-11-12",
+      "checked": "2026-12-10",
+      "release": "v1.4.0",
+      "released": "2026-12-10",
       "preview": null,
       "release_status": "observed",
-      "release_checked": "2026-12-09",
-      "release_observed": "2026-12-09"
+      "release_checked": "2026-12-10",
+      "release_observed": "2026-12-10"
     },
     {
-      "repository": "jlab13/fplist",
-      "url": "https://github.com/jlab13/fplist",
-      "description": "Full Parameter List (fpl): terminal parameter editor for ArduPilot and PX4 over MAVLink, in plain C with notcurses",
-      "created": "2026-11-24T21:15:44Z",
-      "pushed": "2026-12-09T13:55:42Z",
+      "repository": "formiat/px4-ros2-drone-nav",
+      "url": "https://github.com/formiat/px4-ros2-drone-nav",
+      "description": "Autonomous UAV navigation in GNSS-denied indoor spaces with no prior map: stereo VIO (MSCKF) and lidar-inertial odometry with map-based relocalization (SLAM), 3D occupancy mapping, D* Lite path planning and GPU MPPI obstacle avoidance. PX4 + ROS 2 + Gazebo SITL, DARPA SubT Urban.",
+      "created": "2026-07-06T00:14:21Z",
+      "pushed": "2026-12-10T02:14:46Z",
       "license": "MIT",
-      "stars": 2,
+      "stars": 178,
+      "matched_queries": [
+        "topic:visual-inertial-odometry"
+      ],
+      "status": "watch-only; capability unverified",
+      "checked": "2026-12-10",
+      "release": "v0.9.0",
+      "released": "2026-12-06",
+      "preview": null,
+      "release_status": "observed",
+      "release_checked": "2026-12-10",
+      "release_observed": "2026-12-10"
+    },
+    {
+      "repository": "Prateek-elec/ardupilot-log-doctor",
+      "url": "https://github.com/Prateek-elec/ardupilot-log-doctor",
+      "description": "Health check for ArduPilot flight logs: drop in a .BIN, get pass / warn / fail on vibration, clipping, EKF, power, GPS, compass and tuning, with what to fix. Python, no MATLAB.",
+      "created": "2026-11-25T06:17:11Z",
+      "pushed": "2026-12-10T02:08:29Z",
+      "license": "MIT",
+      "stars": 3,
       "matched_queries": [
         "topic:mavlink created:>={created_after}"
       ],
       "status": "watch-only; capability unverified",
-      "checked": "2026-12-09",
+      "checked": "2026-12-10",
       "release": "v0.3.0",
-      "released": "2026-12-09",
+      "released": "2026-11-25",
       "preview": null,
       "release_status": "observed",
-      "release_checked": "2026-12-09",
-      "release_observed": "2026-12-09"
+      "release_checked": "2026-12-10",
+      "release_observed": "2026-12-10"
+    },
+    {
+      "repository": "edsonpetrinijr/reaction-wheel-drone-sim",
+      "url": "https://github.com/edsonpetrinijr/reaction-wheel-drone-sim",
+      "description": "Can a single-rotor drone fly on reaction wheels alone? Physics model, controller and controllability analysis",
+      "created": "2026-12-10T01:07:27Z",
+      "pushed": "2026-12-10T01:07:33Z",
+      "license": "unknown",
+      "stars": 0,
+      "matched_queries": [
+        "topic:drone topic:simulation created:>={created_after}"
+      ],
+      "status": "watch-only; capability unverified",
+      "checked": "2026-12-10",
+      "release": null,
+      "released": null,
+      "preview": null,
+      "release_status": "no-published-release",
+      "release_checked": "2026-12-10",
+      "release_observed": "2026-12-10"
+    },
+    {
+      "repository": "hz2/mavwire",
+      "url": "https://github.com/hz2/mavwire",
+      "description": "no_std MAVLink v1/v2 telemetry message parser and encoder",
+      "created": "2026-08-28T16:38:58Z",
+      "pushed": "2026-12-09T23:46:38Z",
+      "license": "MIT",
+      "stars": 0,
+      "matched_queries": [
+        "topic:mavlink created:>={created_after}"
+      ],
+      "status": "watch-only; capability unverified",
+      "checked": "2026-12-10",
+      "release": null,
+      "released": null,
+      "preview": null,
+      "release_status": "no-published-release",
+      "release_checked": "2026-12-10",
+      "release_observed": "2026-12-10"
     },
     {
       "repository": "rsasaki0109/visloc-rs",
       "url": "https://github.com/rsasaki0109/visloc-rs",
       "description": "SfM, MVS, visual-inertial SLAM, 3D Gaussian Splatting and map-based localization in Rust",
       "created": "2026-05-05T02:35:57Z",
-      "pushed": "2026-12-09T13:28:18Z",
+      "pushed": "2026-12-09T21:22:01Z",
       "license": "NOASSERTION",
-      "stars": 390,
+      "stars": 394,
       "matched_queries": [
         "topic:visual-inertial-odometry"
       ],
       "status": "watch-only; capability unverified",
-      "checked": "2026-12-09",
+      "checked": "2026-12-10",
       "release": "v0.5.0",
       "released": "2026-11-24",
       "preview": null,
       "release_status": "observed",
-      "release_checked": "2026-12-09",
-      "release_observed": "2026-12-09"
-    },
-    {
-      "repository": "Compasless/srot-ground-station",
-      "url": "https://github.com/Compasless/srot-ground-station",
-      "description": "Bondor desktop ground-control app (Electron + React) and the ESP32-C3 LoRa-to-MAVLink bridge for the SROT AUV control board.",
-      "created": "2026-07-29T16:44:13Z",
-      "pushed": "2026-12-09T12:36:42Z",
-      "license": "unknown",
-      "stars": 2,
-      "matched_queries": [
-        "topic:mavlink created:>={created_after}"
-      ],
-      "status": "watch-only; capability unverified",
-      "checked": "2026-12-09",
-      "release": null,
-      "released": null,
-      "preview": null,
-      "release_status": "no-published-release",
-      "release_checked": "2026-12-09",
-      "release_observed": "2026-12-09"
+      "release_checked": "2026-12-10",
+      "release_observed": "2026-12-10"
     },
     {
       "repository": "hammerill/libfpv",
@@ -135,33 +155,13 @@
         "topic:drone topic:simulation created:>={created_after}"
       ],
       "status": "watch-only; capability unverified",
-      "checked": "2026-12-09",
+      "checked": "2026-12-10",
       "release": "v1.6.1",
       "released": "2026-12-09",
       "preview": null,
       "release_status": "observed",
-      "release_checked": "2026-12-09",
-      "release_observed": "2026-12-09"
-    },
-    {
-      "repository": "Teja-ManiKumar/aerodynamics-lab",
-      "url": "https://github.com/Teja-ManiKumar/aerodynamics-lab",
-      "description": "Standalone C++20 & OpenGL 3.3 aerospace CAD (OCCT B-Rep, Freeform Sketcher, Multi-Body Mates), embedded 3D CFD/FEM, MAVLink HIL & 6-DoF flight workbench (1–32 rotors, fixed-wing, VTOL, jets, rockets).",
-      "created": "2026-11-15T18:36:56Z",
-      "pushed": "2026-12-09T07:32:41Z",
-      "license": "NOASSERTION",
-      "stars": 2,
-      "matched_queries": [
-        "topic:drone topic:simulation created:>={created_after}"
-      ],
-      "status": "watch-only; capability unverified",
-      "checked": "2026-12-09",
-      "release": null,
-      "released": null,
-      "preview": null,
-      "release_status": "no-published-release",
-      "release_checked": "2026-12-09",
-      "release_observed": "2026-12-09"
+      "release_checked": "2026-12-10",
+      "release_observed": "2026-12-10"
     },
     {
       "repository": "kornia/kornia-slam",
@@ -175,13 +175,13 @@
         "topic:visual-inertial-odometry"
       ],
       "status": "watch-only; capability unverified",
-      "checked": "2026-12-09",
+      "checked": "2026-12-10",
       "release": "v0.1.0",
       "released": "2026-09-27",
       "preview": null,
       "release_status": "observed",
-      "release_checked": "2026-12-09",
-      "release_observed": "2026-12-09"
+      "release_checked": "2026-12-10",
+      "release_observed": "2026-12-10"
     },
     {
       "repository": "parall3led/openvins-d455-macos",
@@ -195,13 +195,13 @@
         "topic:visual-inertial-odometry"
       ],
       "status": "watch-only; capability unverified",
-      "checked": "2026-12-09",
+      "checked": "2026-12-10",
       "release": null,
       "released": null,
       "preview": null,
       "release_status": "no-published-release",
-      "release_checked": "2026-12-09",
-      "release_observed": "2026-12-09"
+      "release_checked": "2026-12-10",
+      "release_observed": "2026-12-10"
     },
     {
       "repository": "alireza787b/PixEagle",
@@ -215,13 +215,13 @@
         "topic:gstreamer topic:robotics"
       ],
       "status": "watch-only; capability unverified",
-      "checked": "2026-12-09",
+      "checked": "2026-12-10",
       "release": "v7.6.1",
       "released": "2026-11-24",
       "preview": "v7.6.0-rc.4",
       "release_status": "observed",
-      "release_checked": "2026-12-09",
-      "release_observed": "2026-12-09"
+      "release_checked": "2026-12-10",
+      "release_observed": "2026-12-10"
     },
     {
       "repository": "sfwa/dronecan",
@@ -235,13 +235,13 @@
         "topic:dronecan"
       ],
       "status": "watch-only; capability unverified",
-      "checked": "2026-12-09",
+      "checked": "2026-12-10",
       "release": "v0.1.0",
       "released": "2026-12-08",
       "preview": null,
       "release_status": "observed",
-      "release_checked": "2026-12-09",
-      "release_observed": "2026-12-09"
+      "release_checked": "2026-12-10",
+      "release_observed": "2026-12-10"
     }
   ],
   "errors": []
