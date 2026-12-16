@@ -35,7 +35,8 @@
         "field/preflight.md"
       ],
       "review_urls": [
-        "https://betaflight.com/docs/wiki/release/Betaflight-2026-12-Release-Notes"
+        "https://betaflight.com/docs/wiki/release/Betaflight-2026-12-Release-Notes",
+        "https://betaflight.com/releases/2026.12"
       ],
       "checked": "2026-12-16",
       "next_check": "2026-12-23",
@@ -57,7 +58,8 @@
       ],
       "review_urls": [
         "https://betaflight.com/docs/wiki/release/Betaflight-2026-12-Release-Notes",
-        "https://github.com/betaflight/betaflight-app/releases/tag/2026.12.1"
+        "https://betaflight.com/releases/2026.12",
+        "https://github.com/betaflight/betaflight-app/releases/tag/2026.12.2"
       ],
       "checked": "2026-12-16",
       "next_check": "2026-12-23",
@@ -165,8 +167,8 @@
   "repositories": [
     {
       "repository": "DroneWuKong/droneclear_Forge",
-      "revision": "b3e6a0c00edf6e6deb56a23dd0e64ba0517919df",
-      "pushed": "2026-12-15T13:34:28Z",
+      "revision": "8c3fe7cd1235620680a28788531a7d59adaa6959",
+      "pushed": "2026-12-16T13:16:52Z",
       "checked": "2026-12-16",
       "status": "observed"
     },
@@ -227,23 +229,23 @@
       "status": "observed"
     },
     {
-      "repository": "Darthh/kestrel-autonomy",
-      "revision": "d871e90108e3eeb3581e2db1750aaeb658a72124",
-      "pushed": "2026-12-16T02:53:04Z",
+      "repository": "SuleymanEfeEkim/lunar-gcs",
+      "revision": "46db1bf7f735e9875758634e7d970f4ccdaa388c",
+      "pushed": "2026-12-16T14:05:18Z",
       "checked": "2026-12-16",
       "status": "observed"
     },
     {
-      "repository": "rsasaki0109/visloc-rs",
-      "revision": "1e49d333f100bc01936ec1fa85d9f48387bc8a39",
-      "pushed": "2026-12-16T02:43:59Z",
+      "repository": "yunus-kunduz/autonomous-defense-systems",
+      "revision": "460b2eda098a5098c6a435318efb906a9f1f1262",
+      "pushed": "2026-12-16T13:57:55Z",
       "checked": "2026-12-16",
       "status": "observed"
     },
     {
-      "repository": "YQHD711/rgcs",
-      "revision": "2b837b59d5ed4491e3bd9eebd7186c3a6fc07aa9",
-      "pushed": "2026-12-16T02:43:29Z",
+      "repository": "rchiofalo/rustgate",
+      "revision": "444e6991f2011596b13e24afaa5da20f0edb02bb",
+      "pushed": "2026-12-16T12:57:13Z",
       "checked": "2026-12-16",
       "status": "observed"
     }
@@ -486,7 +488,7 @@
       "error": "TimeoutError",
       "http_status": null,
       "last_success": "2026-12-03",
-      "monitored_url": null,
+      "monitored_url": "https://www.st.com/en/microcontrollers-microprocessors/stm32n6-series/products.html",
       "due": "2026-11-06"
     },
     {

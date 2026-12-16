@@ -29,15 +29,15 @@ See [emerging projects](../integration/emerging-technology-watch.md) and [reposi
 
 These links are research leads, not approval to upgrade. Covered versions and factual verification dates remain unchanged until the independent exact-statement gate passes.
 - ArduCopter: covered Copter-4.7.1; observed stable Copter-4.7.3. [source 1](https://github.com/ArduPilot/ardupilot/blob/Copter-4.7.3/ArduCopter/ReleaseNotes.txt)
-- Betaflight: covered 2025.12.0; observed stable 2026.12.2. [source 1](https://betaflight.com/docs/wiki/release/Betaflight-2026-12-Release-Notes)
-- Betaflight App: covered 2025.12.1; observed stable 2026.12.2. [source 1](https://betaflight.com/docs/wiki/release/Betaflight-2026-12-Release-Notes), [source 2](https://github.com/betaflight/betaflight-app/releases/tag/2026.12.1)
+- Betaflight: covered 2025.12.0; observed stable 2026.12.2. [source 1](https://betaflight.com/docs/wiki/release/Betaflight-2026-12-Release-Notes), [source 2](https://betaflight.com/releases/2026.12)
+- Betaflight App: covered 2025.12.1; observed stable 2026.12.2. [source 1](https://betaflight.com/docs/wiki/release/Betaflight-2026-12-Release-Notes), [source 2](https://betaflight.com/releases/2026.12), [source 3](https://github.com/betaflight/betaflight-app/releases/tag/2026.12.2)
 - PX4: covered v1.17.0; observed stable v1.18.0. [source 1](https://docs.px4.io/v1.18/en/releases/1.18), [source 2](https://docs.px4.io/v1.17/en/flight_modes/offboard)
 
 ## Related repository discovery
 
 | Repository | Observed revision | Last push | Check attempted | Status |
 |---|---|---|---|---|
-| [DroneWuKong/droneclear_Forge](https://github.com/DroneWuKong/droneclear_Forge) | b3e6a0c00edf | 2026-12-15 | 2026-12-16 | observed |
+| [DroneWuKong/droneclear_Forge](https://github.com/DroneWuKong/droneclear_Forge) | 8c3fe7cd1235 | 2026-12-16 | 2026-12-16 | observed |
 | [DroneWuKong/forge-data](https://github.com/DroneWuKong/forge-data) | 3041642fdca3 | 2026-10-04 | 2026-12-16 | observed |
 | [DroneWuKong/MultiProtocol-UAS-TAK-Bridge](https://github.com/DroneWuKong/MultiProtocol-UAS-TAK-Bridge) | c74a271057b5 | 2026-11-25 | 2026-12-16 | observed |
 | [DroneWuKong/Orqa_H7_PX4_Ports](https://github.com/DroneWuKong/Orqa_H7_PX4_Ports) | 84d228c63dc8 | 2026-10-24 | 2026-12-16 | observed |
@@ -46,9 +46,9 @@ These links are research leads, not approval to upgrade. Covered versions and fa
 | [DroneWuKong/Orqa_Betaflight_Ports](https://github.com/DroneWuKong/Orqa_Betaflight_Ports) | b868a56f4392 | 2026-12-14 | 2026-12-16 | observed |
 | [DroneWuKong/Orqa_ArduPilot_Ports](https://github.com/DroneWuKong/Orqa_ArduPilot_Ports) | b86bbcfa77be | 2026-11-24 | 2026-12-16 | observed |
 | [DroneWuKong/betaflight-improvements](https://github.com/DroneWuKong/betaflight-improvements) | 48f0c9a3f37c | 2026-10-23 | 2026-12-16 | observed |
-| [Darthh/kestrel-autonomy](https://github.com/Darthh/kestrel-autonomy) | d871e90108e3 | 2026-12-16 | 2026-12-16 | observed |
-| [rsasaki0109/visloc-rs](https://github.com/rsasaki0109/visloc-rs) | 1e49d333f100 | 2026-12-16 | 2026-12-16 | observed |
-| [YQHD711/rgcs](https://github.com/YQHD711/rgcs) | 2b837b59d5ed | 2026-12-16 | 2026-12-16 | observed |
+| [SuleymanEfeEkim/lunar-gcs](https://github.com/SuleymanEfeEkim/lunar-gcs) | 46db1bf7f735 | 2026-12-16 | 2026-12-16 | observed |
+| [yunus-kunduz/autonomous-defense-systems](https://github.com/yunus-kunduz/autonomous-defense-systems) | 460b2eda098a | 2026-12-16 | 2026-12-16 | observed |
+| [rchiofalo/rustgate](https://github.com/rchiofalo/rustgate) | 444e6991f201 | 2026-12-16 | 2026-12-16 | observed |
 
 ## Source checks and review dates
 
