@@ -772,6 +772,14 @@ def _topic_links(entries: Sequence[ContentEntry]) -> str:
 def _topic_document(entry: ContentEntry, slug: str, label: str, description: str, release: str) -> str:
     canonical = SITE_URL.rstrip("/") + "/topics/" + slug + "/"
     source_url = REPOSITORY_URL + "/blob/" + (_source_commit() or "main") + "/" + entry.relative_path
+    # Evidence flags are interactive on the complete Handbook only. Keep a
+    # working path back to that chapter on focused pages.
+    topic_html = re.sub(
+        r'<button\b[^>]*\bclass="report-claim"[^>]*>.*?</button>',
+        f'<a href="/#{html.escape(entry.anchor, quote=True)}">Flag this in full Handbook</a>',
+        entry.html,
+        flags=re.DOTALL,
+    )
     # A base URL keeps asset paths and existing chapter/heading links pointed at
     # the complete Handbook. The focused page remains a separate search entry.
     return f'''<!doctype html>
@@ -799,7 +807,7 @@ main{{width:min(900px,calc(100% - 32px));margin:0 auto;padding:28px 0 64px}}
 <main id="main"><nav class="topic-nav" aria-label="Handbook"><a href="/">Full Handbook</a><a href="/#{html.escape(entry.anchor)}">This chapter in the Handbook</a><a href="{html.escape(source_url, quote=True)}">Source</a></nav>
 <article class="chapter content-card">
 <p class="section-kicker">Published Handbook chapter {entry.number}</p>
-<div class="chapter-body">{entry.html}</div>
+<div class="chapter-body">{topic_html}</div>
 </article>
 <p class="topic-intro">Informational reference. Check current official and manufacturer sources before acting. <a href="/#ch52">Terms and safety limitations</a> · <a href="/#ch50">Corrections</a></p>
 </main></body></html>'''
