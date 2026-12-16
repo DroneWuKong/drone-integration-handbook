@@ -3,7 +3,7 @@
   "sources": [
     {
       "id": "reboot-hub-parts-evidence-guide",
-      "title": "Reboot Hub: DJI Drone Parts — OEM-Pulled Parts and Compatibility",
+      "title": "Reboot Hub: DJI Drone Parts \u2014 OEM-Pulled Parts and Compatibility",
       "url": "https://reboot-hub.com/blogs/the-reboot-hub-chronicle/dji-drone-parts-oem-pulled-replacements-compatibility",
       "passage": "What to do before buying DJI drone parts; How should buyers match DJI part compatibility?; What is the difference between OEM-pulled and aftermarket parts?",
       "accessed": "2026-10-03",
@@ -61,7 +61,7 @@
       "id": "faa-part107-waivers",
       "title": "FAA Part 107 Waivers",
       "url": "https://www.faa.gov/uas/commercial_operators/part_107_waivers",
-      "passage": "Application channel, waiver purpose, § 107.31 BVLOS row, and current process notice",
+      "passage": "Application channel, waiver purpose, \u00a7 107.31 BVLOS row, and current process notice",
       "accessed": "2026-10-02",
       "review_days": 90
     },
@@ -889,7 +889,7 @@
     },
     {
       "id": "reg-part107-bvlos-waiver",
-      "statement": "A Part 107 operator may request a waiver from § 107.31 by showing an equivalent level of safety; new operational-waiver applications use the Aviation Safety Hub.",
+      "statement": "A Part 107 operator may request a waiver from \u00a7 107.31 by showing an equivalent level of safety; new operational-waiver applications use the Aviation Safety Hub.",
       "sources": [
         "faa-part107-waivers"
       ],
@@ -915,7 +915,7 @@
     },
     {
       "id": "reg-part91-public-safety",
-      "statement": "FAA describes Part 91 COAs for qualifying public-aircraft operations and an expedited § 91.113 waiver path limited to entities meeting both PAO and PSO statutory definitions.",
+      "statement": "FAA describes Part 91 COAs for qualifying public-aircraft operations and an expedited \u00a7 91.113 waiver path limited to entities meeting both PAO and PSO statutory definitions.",
       "sources": [
         "faa-part91-public-safety-faq"
       ],
@@ -1013,7 +1013,7 @@
       "revision": 1,
       "history": [],
       "reviewer": "Primary source text and arithmetic checked during the October audit",
-      "statement": "The dimensional example 10 m/s × 0.050 s gives 0.5 m of along-track displacement. It is not a measured camera timing error.",
+      "statement": "The dimensional example 10 m/s \u00d7 0.050 s gives 0.5 m of along-track displacement. It is not a measured camera timing error.",
       "value": 0.5,
       "unit": "m",
       "derivation": {
@@ -1049,7 +1049,7 @@
       "revision": 1,
       "history": [],
       "reviewer": "Primary source text and arithmetic checked during the October audit",
-      "statement": "Benewake lists TFmini-S mass as 5 ± 0.3 g and TFmini Plus as 12 ± 1 g. Exact variant specifications only."
+      "statement": "Benewake lists TFmini-S mass as 5 \u00b1 0.3 g and TFmini Plus as 12 \u00b1 1 g. Exact variant specifications only."
     },
     {
       "id": "sensor-fc-mounting",
