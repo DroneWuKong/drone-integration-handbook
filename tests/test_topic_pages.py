@@ -7,7 +7,7 @@ from pathlib import Path
 from handbook_builder.site import ContentEntry, _published_topics, _topic_document, _write_topic_pages
 
 
-def entry(number, state="published"):
+def entry(number, state="published", markup=None):
     return ContentEntry(
         relative_path=f"fundamentals/chapter-{number}.md",
         source_path=Path(f"fundamentals/chapter-{number}.md"),
@@ -17,7 +17,7 @@ def entry(number, state="published"):
         group="RF",
         order=number,
         number=number,
-        html='<h1>Example chapter</h1><p><a href="#ch2">Next chapter</a></p>',
+        html=markup or '<h1>Example chapter</h1><p><a href="#ch2">Next chapter</a></p>',
         publication_state=state,
     )
 
@@ -34,6 +34,12 @@ class TopicPageTests(unittest.TestCase):
         self.assertIn('href="/#ch1"', document)
         self.assertIn('href="#ch2"', document)
         self.assertNotIn("analytics/ingest", document)
+
+    def test_evidence_flags_link_to_working_full_handbook_action(self):
+        flagged = entry(1, markup='<button type="button" class="report-claim" data-report-claim="sample">Flag this</button>')
+        document = _topic_document(flagged, "uas-radio-links", "UAS Radio Links", "Link types.", "test-release")
+        self.assertIn('href="/#ch1">Flag this in full Handbook</a>', document)
+        self.assertNotIn('class="report-claim"', document)
 
     def test_generated_page_is_absent_for_hold(self):
         with tempfile.TemporaryDirectory() as directory:
