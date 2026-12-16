@@ -43,6 +43,16 @@ from .config import (
 )
 
 
+
+# Focused search entries mirror already published chapters. Holds are excluded.
+TOPIC_GUIDES = (
+    (1, "uas-radio-links", "UAS Radio Links", "Understand the five link types used in drone systems and what each connection carries."),
+    (3, "drone-antennas", "Drone Antennas", "Learn antenna patterns, placement, and practical RF tradeoffs for drone links."),
+    (5, "flight-controller-firmware", "Flight Controller Firmware", "Compare common flight controller firmware families and their integration roles."),
+    (9, "drone-preflight-checklist", "Drone Preflight Checklist", "Start with published preflight checks, then verify the current requirements for your aircraft."),
+    (12, "drone-troubleshooting", "Drone Troubleshooting", "Follow a structured path through common UAS faults and field diagnostics."),
+)
+
 _STATIC_ASSET_SUFFIXES = {
     ".css",
     ".js",
@@ -729,12 +739,81 @@ def render_site(base_dir: Path, entries: Sequence[ContentEntry]) -> str:
             "NAV_MOBILE": render_navigation(entries, mobile=True),
             "CONTENT": render_content(entries),
             "SEARCH_METADATA": _search_metadata(entries),
+            "TOPIC_LINKS": _topic_links(entries),
             "CHAPTER_COUNT": str(counts["chapters"]),
             "PLATFORM_COUNT": str(counts["platforms"]),
             "COMPONENT_COUNT": str(counts["components"]),
             "TOTAL_COUNT": str(len(entries)),
         },
     )
+
+
+
+def _published_topics(entries: Sequence[ContentEntry]) -> list[tuple[ContentEntry, str, str, str]]:
+    by_number = {entry.number: entry for entry in entries if entry.kind == "chapter"}
+    topics = []
+    for number, slug, label, description in TOPIC_GUIDES:
+        entry = by_number.get(number)
+        if entry is not None and entry.publication_state == "published":
+            topics.append((entry, slug, label, description))
+    return topics
+
+
+def _topic_links(entries: Sequence[ContentEntry]) -> str:
+    return "".join(
+        '<a class="route-card" href="/topics/' + html.escape(slug) + '/">'
+        '<span class="route-code">Guide</span><div><strong>' + html.escape(label) +
+        '</strong><p>' + html.escape(description) + '</p></div>'
+        '<span class="route-arrow">→</span></a>'
+        for _, slug, label, description in _published_topics(entries)
+    )
+
+
+def _topic_document(entry: ContentEntry, slug: str, label: str, description: str, release: str) -> str:
+    canonical = SITE_URL.rstrip("/") + "/topics/" + slug + "/"
+    source_url = REPOSITORY_URL + "/blob/" + (_source_commit() or "main") + "/" + entry.relative_path
+    # A base URL keeps asset paths and existing chapter/heading links pointed at
+    # the complete Handbook. The focused page remains a separate search entry.
+    return f'''<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<base href="/"><title>{html.escape(label)} | UAS Handbook</title>
+<meta name="description" content="{html.escape(description, quote=True)}">
+<link rel="canonical" href="{html.escape(canonical, quote=True)}">
+<meta property="og:type" content="article">
+<meta property="og:title" content="{html.escape(label, quote=True)} | UAS Handbook">
+<meta property="og:description" content="{html.escape(description, quote=True)}">
+<meta property="og:url" content="{html.escape(canonical, quote=True)}">
+<link rel="icon" href="/favicon.ico" type="image/x-icon">
+<link rel="stylesheet" href="/assets/handbook.css"><link rel="stylesheet" href="/assets/legal.css">
+<link rel="stylesheet" href="/assets/evidence.css">
+<meta name="handbook-release" content="{html.escape(release, quote=True)}">
+<style>
+body{{background:#0c0c0a;color:#f3efe6;font:16px/1.65 Inter,system-ui,sans-serif;margin:0}}
+main{{width:min(900px,calc(100% - 32px));margin:0 auto;padding:28px 0 64px}}
+.topic-nav{{display:flex;flex-wrap:wrap;gap:16px;border-bottom:1px solid #34372e;padding-bottom:16px}}
+.topic-nav a,a{{color:#8ed7e8}}.topic-intro{{color:#bcb8ad}}
+.chapter-body img{{max-width:100%;height:auto}}
+.chapter-body table{{display:block;max-width:100%;overflow-x:auto}}
+</style></head><body>
+<main id="main"><nav class="topic-nav" aria-label="Handbook"><a href="/">Full Handbook</a><a href="/#{html.escape(entry.anchor)}">This chapter in the Handbook</a><a href="{html.escape(source_url, quote=True)}">Source</a></nav>
+<article class="chapter content-card">
+<p class="section-kicker">Published Handbook chapter {entry.number}</p>
+<div class="chapter-body">{entry.html}</div>
+</article>
+<p class="topic-intro">Informational reference. Check current official and manufacturer sources before acting. <a href="/#ch52">Terms and safety limitations</a> · <a href="/#ch50">Corrections</a></p>
+</main></body></html>'''
+
+
+def _write_topic_pages(output_dir: Path, entries: Sequence[ContentEntry], release: str) -> list[str]:
+    paths = []
+    for entry, slug, label, description in _published_topics(entries):
+        path = "topics/" + slug + "/"
+        destination = output_dir / path / "index.html"
+        destination.parent.mkdir(parents=True, exist_ok=True)
+        destination.write_text(_topic_document(entry, slug, label, description, release), encoding="utf-8")
+        paths.append(path)
+    return paths
 
 
 def _copy_static_assets(source_dir: Path, destination_dir: Path) -> None:
@@ -783,8 +862,12 @@ def favicon_bytes() -> bytes:
             + bitmap)
 
 
-def _write_support_files(base_dir: Path, output_dir: Path, entries: Sequence[ContentEntry]) -> None:
-    (output_dir / "robots.txt").write_text("User-agent: *\nDisallow:\n", encoding="utf-8")
+def _write_support_files(base_dir: Path, output_dir: Path, entries: Sequence[ContentEntry], topic_paths: Sequence[str] = ()) -> None:
+    (output_dir / "robots.txt").write_text("User-agent: *\nDisallow:\nSitemap: " + SITE_URL.rstrip("/") + "/sitemap.xml\n", encoding="utf-8")
+    urls = [SITE_URL.rstrip("/") + "/"] + [SITE_URL.rstrip("/") + "/" + path for path in topic_paths]
+    sitemap = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+    sitemap += "".join("  <url><loc>" + html.escape(url) + "</loc></url>\n" for url in urls)
+    (output_dir / "sitemap.xml").write_text(sitemap + "</urlset>\n", encoding="utf-8")
     (output_dir / "favicon.ico").write_bytes(favicon_bytes())
     # A top-level 404.html disables Pages' implicit homepage fallback.
     shutil.copy2(base_dir / "templates" / "404.html", output_dir / "404.html")
@@ -844,7 +927,8 @@ def build_site(base_dir: Path | str, output_dir: Path | str) -> Path:
 
         (staging / "index.html").write_text(document, encoding="utf-8")
         _copy_static_assets(base / "assets", staging / "assets")
-        _write_support_files(base, staging, entries)
+        topic_paths = _write_topic_pages(staging, entries, release)
+        _write_support_files(base, staging, entries, topic_paths)
         payload = snapshot(entries, evidence_sources, records, tables, release)
         payload["commit"] = _source_commit()
         (staging / "assets/reference-data.json").write_text(json.dumps(payload, ensure_ascii=False, separators=(",",":")))
@@ -869,7 +953,7 @@ def build_site(base_dir: Path | str, output_dir: Path | str) -> Path:
             page = base / ("templates/" + name + ".html")
             if page.is_file():
                 (staging / destination).write_text(page.read_text().replace("</head>", f'<meta name="handbook-release" content="{release}"></head>'))
-        for page in staging.glob("*.html"):
+        for page in staging.rglob("*.html"):
             _version_page_assets(page, staging)
         worker = base / "assets/offline-worker.js"
         if worker.is_file():
