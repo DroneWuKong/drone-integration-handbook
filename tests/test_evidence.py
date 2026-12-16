@@ -98,13 +98,13 @@ class EvidenceTests(unittest.TestCase):
         _,failed,_=inspect(source,{},date(2026,12,2),unavailable)
         self.assertEqual(failed["monitored_url"],source["monitor_url"])
 
-    def test_stm32n6_uses_official_products_monitor_without_advancing_review_date(self):
+    def test_stm32n6_uses_official_st_release_notes_monitor_without_advancing_review_date(self):
         data=json.loads((ROOT/"data/evidence.json").read_text())
         source=next(row for row in data["sources"] if row["id"]=="st-stm32n6")
         self.assertEqual(source["url"],
             "https://www.st.com/en/microcontrollers-microprocessors/stm32n6-series.html")
         self.assertEqual(source["monitor_url"],
-            "https://www.st.com/en/microcontrollers-microprocessors/stm32n6-series/products.html")
+            "https://raw.githubusercontent.com/STMicroelectronics/stm32n6xx-hal-driver/main/Release_Notes.html")
         self.assertEqual(source["accessed"],"2026-10-07")
 
     def test_correction_is_draft_deduplicable_and_preserves_old_version(self):
