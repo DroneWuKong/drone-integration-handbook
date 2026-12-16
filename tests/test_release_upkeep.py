@@ -17,7 +17,8 @@ class ReleaseUpkeepTests(unittest.TestCase):
         for name in ('Betaflight', 'Betaflight App'):
             self.assertIn('https://betaflight.com/docs/wiki/release/Betaflight-2026-12-Release-Notes',
                           rows[name]['review_urls'])
-        self.assertIn('https://github.com/betaflight/betaflight-app/releases/tag/2026.12.1',
+            self.assertIn('https://betaflight.com/releases/2026.12', rows[name]['review_urls'])
+        self.assertIn('https://github.com/betaflight/betaflight-app/releases/tag/2026.12.2',
                       rows['Betaflight App']['review_urls'])
 
     def test_oversized_feed_pages_the_same_history_and_finds_late_prefix(self):
