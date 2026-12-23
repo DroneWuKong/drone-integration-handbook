@@ -32,12 +32,13 @@ These links are research leads, not approval to upgrade. Covered versions and fa
 - Betaflight: covered 2025.12.0; observed stable 2026.12.2. [source 1](https://betaflight.com/docs/wiki/release/Betaflight-2026-12-Release-Notes), [source 2](https://betaflight.com/releases/2026.12)
 - Betaflight App: covered 2025.12.1; observed stable 2026.12.2. [source 1](https://betaflight.com/docs/wiki/release/Betaflight-2026-12-Release-Notes), [source 2](https://betaflight.com/releases/2026.12), [source 3](https://github.com/betaflight/betaflight-app/releases/tag/2026.12.2)
 - PX4: covered v1.17.0; observed stable v1.18.0. [source 1](https://docs.px4.io/v1.18/en/releases/1.18), [source 2](https://docs.px4.io/v1.17/en/flight_modes/offboard)
+- OpenHD: covered not pinned; observed stable v2.6.0. [source 1](https://openhdfpv.org/hardware/wifi-adapters/), [source 2](https://openhdfpv.org/albatross/hardware/wifi-adapters/)
 
 ## Related repository discovery
 
 | Repository | Observed revision | Last push | Check attempted | Status |
 |---|---|---|---|---|
-| [DroneWuKong/droneclear_Forge](https://github.com/DroneWuKong/droneclear_Forge) | 024aacc5a53b | 2026-12-22 | 2026-12-23 | observed |
+| [DroneWuKong/droneclear_Forge](https://github.com/DroneWuKong/droneclear_Forge) | 6c68ebd5865d | 2026-12-23 | 2026-12-23 | observed |
 | [DroneWuKong/forge-data](https://github.com/DroneWuKong/forge-data) | 3041642fdca3 | 2026-10-04 | 2026-12-23 | observed |
 | [DroneWuKong/MultiProtocol-UAS-TAK-Bridge](https://github.com/DroneWuKong/MultiProtocol-UAS-TAK-Bridge) | c74a271057b5 | 2026-11-25 | 2026-12-23 | observed |
 | [DroneWuKong/Orqa_H7_PX4_Ports](https://github.com/DroneWuKong/Orqa_H7_PX4_Ports) | 84d228c63dc8 | 2026-10-24 | 2026-12-23 | observed |
@@ -46,9 +47,9 @@ These links are research leads, not approval to upgrade. Covered versions and fa
 | [DroneWuKong/Orqa_Betaflight_Ports](https://github.com/DroneWuKong/Orqa_Betaflight_Ports) | b868a56f4392 | 2026-12-14 | 2026-12-23 | observed |
 | [DroneWuKong/Orqa_ArduPilot_Ports](https://github.com/DroneWuKong/Orqa_ArduPilot_Ports) | b86bbcfa77be | 2026-11-24 | 2026-12-23 | observed |
 | [DroneWuKong/betaflight-improvements](https://github.com/DroneWuKong/betaflight-improvements) | 48f0c9a3f37c | 2026-10-23 | 2026-12-23 | observed |
-| [formiat/px4-ros2-drone-nav](https://github.com/formiat/px4-ros2-drone-nav) | 34ee1d4c115d | 2026-12-23 | 2026-12-23 | observed |
-| [Darthh/kestrel-autonomy](https://github.com/Darthh/kestrel-autonomy) | be63e3a39620 | 2026-12-23 | 2026-12-23 | observed |
-| [rsasaki0109/visloc-rs](https://github.com/rsasaki0109/visloc-rs) | 8078b9a01d16 | 2026-12-23 | 2026-12-23 | observed |
+| [uavmatrix/mavcraft](https://github.com/uavmatrix/mavcraft) | 8d56d6a58c25 | 2026-12-23 | 2026-12-23 | observed |
+| [serhii-voronyi/ardupilot-sitl-tests](https://github.com/serhii-voronyi/ardupilot-sitl-tests) | 0daac28fe0df | 2026-12-23 | 2026-12-23 | observed |
+| [sfwa/dronecan](https://github.com/sfwa/dronecan) | b8b98f76953e | 2026-12-23 | 2026-12-23 | observed |
 
 ## Source checks and review dates
 
