@@ -107,6 +107,15 @@ class EvidenceTests(unittest.TestCase):
             "https://raw.githubusercontent.com/STMicroelectronics/stm32n6xx-hal-driver/main/Release_Notes.html")
         self.assertEqual(source["accessed"],"2026-10-07")
 
+    def test_itu_p525_uses_stable_official_pdf_without_advancing_review_date(self):
+        data=json.loads((ROOT/"data/evidence.json").read_text())
+        source=next(row for row in data["sources"] if row["id"]=="itu-p525")
+        self.assertEqual(source["url"],
+            "https://www.itu.int/rec/R-REC-P.525-5-202411-I/en")
+        self.assertEqual(source["monitor_url"],
+            "https://www.itu.int/dms_pubrec/itu-r/rec/p/R-REC-P.525-5-202411-I!!PDF-E.pdf")
+        self.assertEqual(source["accessed"],"2026-10-01")
+
     def test_correction_is_draft_deduplicable_and_preserves_old_version(self):
         from prepare_correction import prepare
         data=json.loads((ROOT/"data/evidence.json").read_text());old=json.dumps(data,sort_keys=True);claim=data["claims"][0]

@@ -73,6 +73,10 @@
       "id": "OpenHD",
       "repository": "OpenHD/OpenHD",
       "covered": null,
+      "review_urls": [
+        "https://openhdfpv.org/hardware/wifi-adapters/",
+        "https://openhdfpv.org/albatross/hardware/wifi-adapters/"
+      ],
       "check_days": 7,
       "sections": [
         "components/openhd-implementation-guide.md",
