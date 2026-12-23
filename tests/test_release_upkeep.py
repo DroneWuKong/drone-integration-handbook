@@ -21,6 +21,14 @@ class ReleaseUpkeepTests(unittest.TestCase):
         self.assertIn('https://github.com/betaflight/betaflight-app/releases/tag/2026.12.2',
                       rows['Betaflight App']['review_urls'])
 
+    def test_openhd_includes_current_official_adapter_review_leads(self):
+        config = json.loads((Path(__file__).resolve().parents[1] / 'data/maintenance-config.json').read_text())
+        row = next(row for row in config['releases'] if row['id'] == 'OpenHD')
+        self.assertEqual(row['review_urls'], [
+            'https://openhdfpv.org/hardware/wifi-adapters/',
+            'https://openhdfpv.org/albatross/hardware/wifi-adapters/',
+        ])
+
     def test_oversized_feed_pages_the_same_history_and_finds_late_prefix(self):
         rows = [{'tag_name': 'Plane-' + str(i), 'published_at': '2026-10-01T00:00:00Z',
                  'html_url': 'https://github.com/example/repo/releases', 'assets': ['unused']}
