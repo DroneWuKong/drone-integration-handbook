@@ -753,6 +753,22 @@
       "generated_internal_id": "CONT_AWD_W31P4Q22F0248_9700_W31P4Q22D0025_9700"
     },
     {
+      "internal_id": 190545319,
+      "Award ID": "FA680026C0003",
+      "Recipient Name": "BRIGHT SILICON TECHNOLOGIES, INC.",
+      "Award Amount": 1499998.0,
+      "Total Outlays": null,
+      "Description": "COUNTER UNMANNED AIRCRAFT SYSTEM USING LIGHT RADAR (OPTICAL RANGING AND IDENTIFICATION OPERATIONAL NETWORK)",
+      "Start Date": "2026-05-13",
+      "End Date": "2028-02-12",
+      "Awarding Agency": "Department of Defense",
+      "Awarding Sub Agency": "Department of the Air Force",
+      "Award Type": null,
+      "awarding_agency_id": 1173,
+      "agency_slug": "department-of-defense",
+      "generated_internal_id": "CONT_AWD_FA680026C0003_9700_-NONE-_-NONE-"
+    },
+    {
       "internal_id": 186466861,
       "Award ID": "W31P4Q24F0280",
       "Recipient Name": "TEXTRON SYSTEMS CORPORATION",
@@ -783,22 +799,6 @@
       "awarding_agency_id": 731,
       "agency_slug": "department-of-transportation",
       "generated_internal_id": "CONT_AWD_697DCK26C00168_6920_-NONE-_-NONE-"
-    },
-    {
-      "internal_id": 124603434,
-      "Award ID": "697DCK26C00206",
-      "Recipient Name": "LIGHTHOUSE AVIONICS INC.",
-      "Award Amount": 1322361.06,
-      "Total Outlays": 0.0,
-      "Description": "BAA CALL 001A-2026 DEVELOPMENT OF NON-SYSTEM SPECIFIC TECHNOLOGY TO INTEGRATE UNMANNED AIRCRAFT SYSTEMS (UAS) INTO THE NAS",
-      "Start Date": "2026-09-16",
-      "End Date": "2027-09-24",
-      "Awarding Agency": "Department of Transportation",
-      "Awarding Sub Agency": "Federal Aviation Administration",
-      "Award Type": null,
-      "awarding_agency_id": 731,
-      "agency_slug": "department-of-transportation",
-      "generated_internal_id": "CONT_AWD_697DCK26C00206_6920_-NONE-_-NONE-"
     },
     {
       "internal_id": 98267320,
@@ -6840,7 +6840,7 @@
       "Total Outlays": null,
       "Description": "INL DRONES AND GROUND CONTROL STATIONS",
       "Start Date": "2026-02-19",
-      "End Date": "2026-12-31",
+      "End Date": "2027-06-30",
       "Awarding Agency": "Department of State",
       "Awarding Sub Agency": "Department of State",
       "Award Type": null,
@@ -13105,6 +13105,6 @@
       "generated_internal_id": "ASST_NON_693JJ22440000ER01VTP231730_069"
     }
   ],
-  "scraped_at": "2026-12-30T10:35:14.191495+00:00",
+  "scraped_at": "2026-12-31T10:35:22.707941+00:00",
   "count": 819
 }
