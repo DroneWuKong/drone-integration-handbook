@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-31T10:35:22.707941+00:00",
+  "generated_at": "2027-01-01T10:35:20.685960+00:00",
   "federal_awards_total": 808,
   "gray_zone_federal_matches": 0,
   "news_signals_total": 89,
-  "gray_zone_news_mentions": 14,
+  "gray_zone_news_mentions": 13,
   "all_gray_zone_signals": [
     {
       "id": "sol-c6b685da65",
@@ -24,7 +24,7 @@
       "gray_zone_flag": true,
       "blue_uas_flag": false,
       "query": "DJI ban government procurement alternative",
-      "scraped_at": "2026-12-31T10:35:22.707941+00:00"
+      "scraped_at": "2027-01-01T10:35:20.685960+00:00"
     },
     {
       "id": "sol-584291afdf",
@@ -45,7 +45,7 @@
       "gray_zone_flag": true,
       "blue_uas_flag": false,
       "query": "DJI ban government procurement alternative",
-      "scraped_at": "2026-12-31T10:35:22.707941+00:00"
+      "scraped_at": "2027-01-01T10:35:20.685960+00:00"
     },
     {
       "id": "sol-0db57d1b61",
@@ -66,28 +66,7 @@
       "gray_zone_flag": true,
       "blue_uas_flag": false,
       "query": "Autel government purchase law enforcement",
-      "scraped_at": "2026-12-31T10:35:22.707941+00:00"
-    },
-    {
-      "id": "sol-36988897e0",
-      "source": "news",
-      "source_label": "\u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0456 \u041d\u0430\u0446\u0456\u043e\u043d\u0430\u043b\u044c\u043d\u0456 \u041d\u043e\u0432\u0438\u043d\u0438 (\u0423\u041d\u041d)",
-      "type": "news_signal",
-      "title": "US lawmakers call for investigation of Chinese drone manufacturer Autel Robotics - \u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0456 \u041d\u0430\u0446\u0456\u043e\u043d\u0430\u043b\u044c\u043d\u0456 \u041d\u043e\u0432\u0438\u043d\u0438 (\u0423\u041d\u041d)",
-      "agency": "",
-      "sub_agency": "",
-      "recipient": "",
-      "amount": null,
-      "award_id": null,
-      "posted_date": "Thu, 30 Nov 2023 08:00:00 GMT",
-      "deadline": null,
-      "naics": null,
-      "set_aside": null,
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQeUc4dDV2NGxCbUF0M2NZVUF5WXN5UXI1OU9oa2wyazdwNGdveUdmZUhZbjZMc2dGZms2NHNsZzhaSzJJSVB5bHlTZzVuMlFNRVBrdGZqZ2tHMjNFLVZHMHVEMk4yREg2dmMzOVpMTkx0VUl4RC1ZTGNFTmxKcnNsY3RCTGZqeDF1TzNHeG1LaldWNXJJMlJxUExBSEphWFNPcGRDVkJzNHhoZGvSAaoBQVVfeXFMTW9HN0hYNmlVaVBZcGpPTmlkUWpUMFB4Y3FlY0N0dkEzY2xPR21pUXp1aVN6T05KNURxZkMyWFozREszZDJkQTRJUVpyVVNTWFd5M0N0MXZZQzJlSENLM0c4VFVNTDdVajAzU2dHZUNaY2Q1UU9aOVY5aVhPZC14emN5anY4b053RllxSUZMWHNuMW1wQWM2Z0xSdzNOQXZUekN0V2R1RGhxaFE?oc=5",
-      "gray_zone_flag": true,
-      "blue_uas_flag": false,
-      "query": "Autel government purchase law enforcement",
-      "scraped_at": "2026-12-31T10:35:22.707941+00:00"
+      "scraped_at": "2027-01-01T10:35:20.685960+00:00"
     },
     {
       "id": "sol-5ce0858ca1",
@@ -108,28 +87,28 @@
       "gray_zone_flag": true,
       "blue_uas_flag": false,
       "query": "Autel government purchase law enforcement",
-      "scraped_at": "2026-12-31T10:35:22.707941+00:00"
+      "scraped_at": "2027-01-01T10:35:20.685960+00:00"
     },
     {
-      "id": "sol-9b98e233e8",
+      "id": "sol-d9c06ec4f9",
       "source": "news",
-      "source_label": "SecNews.gr",
+      "source_label": "MLQ.ai",
       "type": "news_signal",
-      "title": "DJI White-label Entities: FCC blocks 9 companies in the US - SecNews.gr",
+      "title": "FCC bans US imports of nine DJI white-label drone brands and XAG - MLQ.ai",
       "agency": "",
       "sub_agency": "",
       "recipient": "",
       "amount": null,
       "award_id": null,
-      "posted_date": "Thu, 24 Dec 2026 15:50:00 GMT",
+      "posted_date": "Thu, 24 Dec 2026 08:00:00 GMT",
       "deadline": null,
       "naics": null,
       "set_aside": null,
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQ1ZoOHh0SzlxcHhsT1I5YjMzcWRRSUs5YWszVkdmMG80ZnI0RG8yRW1kcEo4cXNfZ1IwU1NzRVJKMEw5dXRuZGc5d05vS0tvZU5nZGdFRW40Ym1weVBqUW1fbW41OXVuMk1TUktxSWl5X0VDRGlMVzlVTnczeFlRYVNn?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPU2ZCXy1DZWpmYjZqSl9RR0tFV0l2dHJ0QXFJTFV2YW5fV0V0UDBXLUppSXl1Q016Nlg4TzBsM1NHWkhXOWtJcWJ4NUlRY1VzRTNSNjF0YmZRZWdnRld3SGZQVzhEQWF2Ync0Ylp4bmh4Y2RZWTJPUS1ZQ0k2ekJOOGNvNDRPWHQxU1BhQXlwdWo3RzdnQ0hUWTlHcmhDUTFGV3NBM3FXUVpnUjg?oc=5",
       "gray_zone_flag": true,
       "blue_uas_flag": false,
       "query": "Anzu Robotics government contract",
-      "scraped_at": "2026-12-31T10:35:22.707941+00:00"
+      "scraped_at": "2027-01-01T10:35:20.685960+00:00"
     },
     {
       "id": "sol-1dad3d3825",
@@ -150,7 +129,7 @@
       "gray_zone_flag": true,
       "blue_uas_flag": false,
       "query": "DJI ban government procurement alternative",
-      "scraped_at": "2026-12-31T10:35:22.707941+00:00"
+      "scraped_at": "2027-01-01T10:35:20.685960+00:00"
     },
     {
       "id": "sol-c3e9cb32aa",
@@ -171,7 +150,7 @@
       "gray_zone_flag": true,
       "blue_uas_flag": false,
       "query": "Anzu Robotics government contract",
-      "scraped_at": "2026-12-31T10:35:22.707941+00:00"
+      "scraped_at": "2027-01-01T10:35:20.685960+00:00"
     },
     {
       "id": "sol-1ccc75ae24",
@@ -192,7 +171,7 @@
       "gray_zone_flag": true,
       "blue_uas_flag": false,
       "query": "DJI ban government procurement alternative",
-      "scraped_at": "2026-12-31T10:35:22.707941+00:00"
+      "scraped_at": "2027-01-01T10:35:20.685960+00:00"
     },
     {
       "id": "sol-e26bd9c983",
@@ -213,7 +192,7 @@
       "gray_zone_flag": true,
       "blue_uas_flag": false,
       "query": "Autel government purchase law enforcement",
-      "scraped_at": "2026-12-31T10:35:22.707941+00:00"
+      "scraped_at": "2027-01-01T10:35:20.685960+00:00"
     },
     {
       "id": "sol-0947b3c182",
@@ -234,7 +213,7 @@
       "gray_zone_flag": true,
       "blue_uas_flag": false,
       "query": "DJI ban government procurement alternative",
-      "scraped_at": "2026-12-31T10:35:22.707941+00:00"
+      "scraped_at": "2027-01-01T10:35:20.685960+00:00"
     },
     {
       "id": "sol-ca661cc52a",
@@ -255,7 +234,7 @@
       "gray_zone_flag": true,
       "blue_uas_flag": false,
       "query": "DJI ban government procurement alternative",
-      "scraped_at": "2026-12-31T10:35:22.707941+00:00"
+      "scraped_at": "2027-01-01T10:35:20.685960+00:00"
     },
     {
       "id": "sol-52eecf0ec4",
@@ -276,7 +255,7 @@
       "gray_zone_flag": true,
       "blue_uas_flag": false,
       "query": "Anzu Robotics government contract",
-      "scraped_at": "2026-12-31T10:35:22.707941+00:00"
+      "scraped_at": "2027-01-01T10:35:20.685960+00:00"
     },
     {
       "id": "sol-79dd7b150e",
@@ -297,14 +276,14 @@
       "gray_zone_flag": true,
       "blue_uas_flag": false,
       "query": "Autel government purchase law enforcement",
-      "scraped_at": "2026-12-31T10:35:22.707941+00:00"
+      "scraped_at": "2027-01-01T10:35:20.685960+00:00"
     }
   ],
   "vendors_flagged": [
-    "autel",
+    "autel robotics",
     "anzu",
-    "dji",
     "anzu robotics",
-    "autel robotics"
+    "autel",
+    "dji"
   ]
 }
