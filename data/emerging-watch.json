@@ -1,147 +1,207 @@
 {
   "schema_version": 1,
-  "checked": "2026-12-31",
-  "next_check": "2027-01-07",
+  "checked": "2027-01-01",
+  "next_check": "2027-01-08",
   "projects": [
-    {
-      "repository": "demna63/DroneHub-GCS",
-      "url": "https://github.com/demna63/DroneHub-GCS",
-      "description": "Ground control station for PX4 and ArduPilot drones, Georgian and English. macOS, Windows, Linux, Android.",
-      "created": "2026-06-26T08:46:14Z",
-      "pushed": "2026-12-31T03:10:00Z",
-      "license": "GPL-3.0",
-      "stars": 2,
-      "matched_queries": [
-        "topic:mavlink created:>={created_after}"
-      ],
-      "status": "watch-only; capability unverified",
-      "checked": "2026-12-31",
-      "release": "v1.4.4",
-      "released": "2026-12-27",
-      "preview": null,
-      "release_status": "observed",
-      "release_checked": "2026-12-31",
-      "release_observed": "2026-12-31"
-    },
-    {
-      "repository": "formiat/px4-ros2-drone-nav",
-      "url": "https://github.com/formiat/px4-ros2-drone-nav",
-      "description": "Open-source autonomous quadcopter (quadrotor, UAV) navigation for PX4 and ROS 2: GPS-denied (GNSS-denied) indoor flight with no prior map. Stereo visual-inertial odometry (VIO), lidar-inertial odometry, SLAM relocalization, 3D mapping, D* Lite path planning, GPU MPPI obstacle avoidance. Gazebo SITL, simulation only.",
-      "created": "2026-07-06T00:14:21Z",
-      "pushed": "2026-12-31T02:27:37Z",
-      "license": "MIT",
-      "stars": 196,
-      "matched_queries": [
-        "topic:visual-inertial-odometry"
-      ],
-      "status": "watch-only; capability unverified",
-      "checked": "2026-12-31",
-      "release": "v0.11.0",
-      "released": "2026-12-25",
-      "preview": "replay-bags-v1",
-      "release_status": "observed",
-      "release_checked": "2026-12-31",
-      "release_observed": "2026-12-31"
-    },
     {
       "repository": "DavidAlpert11/SignalViewer",
       "url": "https://github.com/DavidAlpert11/SignalViewer",
       "description": "Offline engineering data analysis & validation workbench for any time-series data – compare runs, find what changed, check limits in CI, sweep parameters, report. CSV, Parquet, HDF5, MATLAB, ROS 2, CAN, PX4, ArduPilot.",
       "created": "2026-10-11T19:22:58Z",
-      "pushed": "2026-12-31T02:18:32Z",
+      "pushed": "2027-01-01T02:39:23Z",
       "license": "MIT",
       "stars": 4,
       "matched_queries": [
         "topic:mavlink created:>={created_after}"
       ],
       "status": "watch-only; capability unverified",
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "release": "v1.65.1",
       "released": "2026-12-30",
       "preview": null,
       "release_status": "observed",
-      "release_checked": "2026-12-31",
-      "release_observed": "2026-12-31"
+      "release_checked": "2027-01-01",
+      "release_observed": "2027-01-01"
     },
     {
-      "repository": "jarretaorcutt/hangar-five",
-      "url": "https://github.com/jarretaorcutt/hangar-five",
-      "description": "Free 3D training for aerospace, defense and drone jobs. Match a class to a job, practice the tasks, log hours, show an employer.",
-      "created": "2026-12-23T23:30:42Z",
-      "pushed": "2026-12-31T02:08:14Z",
-      "license": "NOASSERTION",
-      "stars": 0,
+      "repository": "formiat/px4-ros2-drone-nav",
+      "url": "https://github.com/formiat/px4-ros2-drone-nav",
+      "description": "Open-source autonomous quadcopter (quadrotor, UAV) navigation for PX4 and ROS 2: GPS-denied (GNSS-denied) indoor flight with no prior map. Stereo visual-inertial odometry (VIO), lidar-inertial odometry, SLAM relocalization, 3D mapping, D* Lite path planning, GPU MPPI obstacle avoidance. Gazebo SITL, simulation only.",
+      "created": "2026-07-06T00:14:21Z",
+      "pushed": "2027-01-01T01:56:45Z",
+      "license": "MIT",
+      "stars": 197,
       "matched_queries": [
-        "topic:drone topic:simulation created:>={created_after}"
+        "topic:visual-inertial-odometry"
       ],
       "status": "watch-only; capability unverified",
-      "checked": "2026-12-31",
-      "release": "v5.1.0",
-      "released": "2026-12-29",
-      "preview": null,
+      "checked": "2027-01-01",
+      "release": "v0.11.0",
+      "released": "2026-12-25",
+      "preview": "replay-bags-v1",
       "release_status": "observed",
-      "release_checked": "2026-12-31",
-      "release_observed": "2026-12-31"
+      "release_checked": "2027-01-01",
+      "release_observed": "2027-01-01"
     },
     {
       "repository": "rsasaki0109/visloc-rs",
       "url": "https://github.com/rsasaki0109/visloc-rs",
       "description": "SfM, MVS, visual-inertial SLAM, 3D Gaussian Splatting and map-based localization in Rust",
       "created": "2026-05-05T02:35:57Z",
-      "pushed": "2026-12-31T01:57:39Z",
+      "pushed": "2026-12-31T23:25:21Z",
       "license": "NOASSERTION",
-      "stars": 522,
+      "stars": 524,
       "matched_queries": [
         "topic:visual-inertial-odometry"
       ],
       "status": "watch-only; capability unverified",
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "release": "v0.6.0",
       "released": "2026-12-15",
       "preview": null,
       "release_status": "observed",
-      "release_checked": "2026-12-31",
-      "release_observed": "2026-12-31"
+      "release_checked": "2027-01-01",
+      "release_observed": "2027-01-01"
     },
     {
-      "repository": "hakoniwalab/athrill-target-riscv",
-      "url": "https://github.com/hakoniwalab/athrill-target-riscv",
-      "description": "RISC-V (RV64IMFC) target for the Athrill instruction-set simulator. Runs PX4/NuttX firmware for AIFoundry Erbium with deterministic execution and MAVLink/QGroundControl support.",
-      "created": "2026-11-02T20:07:10Z",
-      "pushed": "2026-12-31T01:19:26Z",
-      "license": "MIT",
-      "stars": 1,
+      "repository": "demna63/DroneHub-GCS",
+      "url": "https://github.com/demna63/DroneHub-GCS",
+      "description": "Ground control station for PX4 and ArduPilot drones, Georgian and English. macOS, Windows, Linux, Android.",
+      "created": "2026-06-26T08:46:14Z",
+      "pushed": "2026-12-31T23:08:09Z",
+      "license": "GPL-3.0",
+      "stars": 2,
       "matched_queries": [
         "topic:mavlink created:>={created_after}"
       ],
       "status": "watch-only; capability unverified",
-      "checked": "2026-12-31",
-      "release": "v0.2.0",
-      "released": "2026-11-08",
+      "checked": "2027-01-01",
+      "release": "v1.4.4",
+      "released": "2026-12-27",
       "preview": null,
       "release_status": "observed",
-      "release_checked": "2026-12-31",
-      "release_observed": "2026-12-31"
+      "release_checked": "2027-01-01",
+      "release_observed": "2027-01-01"
+    },
+    {
+      "repository": "jarretaorcutt/hangar-five",
+      "url": "https://github.com/jarretaorcutt/hangar-five",
+      "description": "Free 3D training for aerospace, defense and drone jobs. Match a class to a job, practice the tasks, log hours, show an employer.",
+      "created": "2026-12-23T23:30:42Z",
+      "pushed": "2026-12-31T21:46:14Z",
+      "license": "NOASSERTION",
+      "stars": 0,
+      "matched_queries": [
+        "topic:drone topic:simulation created:>={created_after}"
+      ],
+      "status": "watch-only; capability unverified",
+      "checked": "2027-01-01",
+      "release": "v5.1.0",
+      "released": "2026-12-29",
+      "preview": null,
+      "release_status": "observed",
+      "release_checked": "2027-01-01",
+      "release_observed": "2027-01-01"
+    },
+    {
+      "repository": "isamabdullah88/visual-inertial-odometry",
+      "url": "https://github.com/isamabdullah88/visual-inertial-odometry",
+      "description": "An implementation of the MSCKF algorithm for Visual Inertial Odometry for pose estimation of a mobile platform (such as a robot)",
+      "created": "2017-10-27T18:11:59Z",
+      "pushed": "2026-12-31T19:55:29Z",
+      "license": "Apache-2.0",
+      "stars": 37,
+      "matched_queries": [
+        "topic:visual-inertial-odometry"
+      ],
+      "status": "watch-only; capability unverified",
+      "checked": "2027-01-01",
+      "release": null,
+      "released": null,
+      "preview": null,
+      "release_status": "no-published-release",
+      "release_checked": "2027-01-01",
+      "release_observed": "2027-01-01"
+    },
+    {
+      "repository": "hammerill/libfpv",
+      "url": "https://github.com/hammerill/libfpv",
+      "description": "FPV drone in any game. FPV drone simulator as a library, backed up with real Betaflight.",
+      "created": "2026-10-12T18:59:51Z",
+      "pushed": "2026-12-31T18:57:20Z",
+      "license": "GPL-3.0",
+      "stars": 110,
+      "matched_queries": [
+        "topic:drone topic:simulation created:>={created_after}"
+      ],
+      "status": "watch-only; capability unverified",
+      "checked": "2027-01-01",
+      "release": "v1.14.8",
+      "released": "2026-12-29",
+      "preview": "v1.15.4",
+      "release_status": "observed",
+      "release_checked": "2027-01-01",
+      "release_observed": "2027-01-01"
     },
     {
       "repository": "alireza787b/PixEagle",
       "url": "https://github.com/alireza787b/PixEagle",
-      "description": "Computer vision, object tracking, and target following for PX4 drones using OpenCV, YOLO, MAVSDK, MAVLink, and a real-time web dashboard",
+      "description": "Open-source computer vision for PX4 drones and Pixhawk flight controllers. Track objects with OpenCV, detect them with YOLO and view live video in a web dashboard.",
       "created": "2024-02-16T09:43:16Z",
-      "pushed": "2026-12-31T01:14:16Z",
+      "pushed": "2026-12-31T18:31:14Z",
       "license": "Apache-2.0",
       "stars": 88,
       "matched_queries": [
         "topic:gstreamer topic:robotics"
       ],
       "status": "watch-only; capability unverified",
-      "checked": "2026-12-31",
-      "release": "v7.7.0",
-      "released": "2026-12-29",
+      "checked": "2027-01-01",
+      "release": "v7.8.1",
+      "released": "2026-12-31",
       "preview": "v7.6.0-rc.4",
       "release_status": "observed",
-      "release_checked": "2026-12-31",
-      "release_observed": "2026-12-31"
+      "release_checked": "2027-01-01",
+      "release_observed": "2027-01-01"
+    },
+    {
+      "repository": "VOLTEKOVER/OmniRID-Universal-Drone-ID",
+      "url": "https://github.com/VOLTEKOVER/OmniRID-Universal-Drone-ID",
+      "description": "OmniRID — A universal, hardware-agnostic drone identification transmitter, built in Rust. Any protocol in, any protocol out.Input drivers read GPS/telemetry from any flight controller protocol (MAVLink, MSP, NMEA, DroneCAN...). Output drivers broadcast via any RID standard (ASTM F3411, EU ASD-STAN, or future ones)",
+      "created": "2026-06-05T10:27:12Z",
+      "pushed": "2026-12-31T16:13:48Z",
+      "license": "AGPL-3.0",
+      "stars": 1,
+      "matched_queries": [
+        "topic:dronecan"
+      ],
+      "status": "watch-only; capability unverified",
+      "checked": "2027-01-01",
+      "release": null,
+      "released": null,
+      "preview": null,
+      "release_status": "no-published-release",
+      "release_checked": "2027-01-01",
+      "release_observed": "2027-01-01"
+    },
+    {
+      "repository": "macarm86/can_adapter_fw",
+      "url": "https://github.com/macarm86/can_adapter_fw",
+      "description": "Firmware for the CAN to UART adapter board (STM32G431): DroneCAN battery node on FreeRTOS, work in progress",
+      "created": "2026-12-24T16:39:49Z",
+      "pushed": "2026-12-31T11:55:48Z",
+      "license": "MIT",
+      "stars": 0,
+      "matched_queries": [
+        "topic:dronecan"
+      ],
+      "status": "watch-only; capability unverified",
+      "checked": "2027-01-01",
+      "release": null,
+      "released": null,
+      "preview": null,
+      "release_status": "no-published-release",
+      "release_checked": "2027-01-01",
+      "release_observed": "2027-01-01"
     },
     {
       "repository": "TOTON95/zephyr-dronecan",
@@ -155,93 +215,33 @@
         "topic:dronecan"
       ],
       "status": "watch-only; capability unverified",
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "release": null,
       "released": null,
       "preview": null,
       "release_status": "no-published-release",
-      "release_checked": "2026-12-31",
-      "release_observed": "2026-12-31"
+      "release_checked": "2027-01-01",
+      "release_observed": "2027-01-01"
     },
     {
-      "repository": "hammerill/libfpv",
-      "url": "https://github.com/hammerill/libfpv",
-      "description": "FPV drone in any game. FPV drone simulator as a library, backed up with real Betaflight.",
-      "created": "2026-10-12T18:59:51Z",
-      "pushed": "2026-12-31T00:08:20Z",
-      "license": "GPL-3.0",
-      "stars": 109,
-      "matched_queries": [
-        "topic:drone topic:simulation created:>={created_after}"
-      ],
-      "status": "watch-only; capability unverified",
-      "checked": "2026-12-31",
-      "release": "v1.14.8",
-      "released": "2026-12-29",
-      "preview": "v1.15.0",
-      "release_status": "observed",
-      "release_checked": "2026-12-31",
-      "release_observed": "2026-12-31"
-    },
-    {
-      "repository": "ebeirne/px4-fault-tests",
-      "url": "https://github.com/ebeirne/px4-fault-tests",
-      "description": "Breaks one sensor on a simulated PX4 drone in mid-air, proves from the flight log that it broke, and scores what happened. 300 flights.",
-      "created": "2026-12-30T21:48:32Z",
-      "pushed": "2026-12-30T22:14:06Z",
-      "license": "MIT",
-      "stars": 0,
-      "matched_queries": [
-        "topic:drone topic:simulation created:>={created_after}"
-      ],
-      "status": "watch-only; capability unverified",
-      "checked": "2026-12-31",
-      "release": null,
-      "released": null,
-      "preview": null,
-      "release_status": "no-published-release",
-      "release_checked": "2026-12-31",
-      "release_observed": "2026-12-31"
-    },
-    {
-      "repository": "taliyuh/drone-control",
-      "url": "https://github.com/taliyuh/drone-control",
-      "description": "Tell a drone what to do in plain words: a 2B decision model works out what you mean, and the drone flies it. Isaac Sim, PX4, ROS 2",
-      "created": "2026-11-12T22:07:19Z",
-      "pushed": "2026-12-30T17:04:18Z",
-      "license": "unknown",
-      "stars": 0,
-      "matched_queries": [
-        "topic:drone topic:simulation created:>={created_after}"
-      ],
-      "status": "watch-only; capability unverified",
-      "checked": "2026-12-31",
-      "release": null,
-      "released": null,
-      "preview": null,
-      "release_status": "no-published-release",
-      "release_checked": "2026-12-31",
-      "release_observed": "2026-12-31"
-    },
-    {
-      "repository": "macarm86/can_adapter_fw",
-      "url": "https://github.com/macarm86/can_adapter_fw",
-      "description": "Firmware for the CAN to UART adapter board (STM32G431): DroneCAN battery node on FreeRTOS, work in progress",
-      "created": "2026-12-24T16:39:49Z",
-      "pushed": "2026-12-30T16:36:44Z",
-      "license": "NOASSERTION",
-      "stars": 0,
+      "repository": "PonomarevDA/libdcnode",
+      "url": "https://github.com/PonomarevDA/libdcnode",
+      "description": "Lightweight DroneCAN node toolkit built on top of libcanard, platform_specific and libparams",
+      "created": "2023-12-21T15:40:36Z",
+      "pushed": "2026-12-28T15:27:48Z",
+      "license": "MPL-2.0",
+      "stars": 5,
       "matched_queries": [
         "topic:dronecan"
       ],
       "status": "watch-only; capability unverified",
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "release": null,
       "released": null,
       "preview": null,
       "release_status": "no-published-release",
-      "release_checked": "2026-12-31",
-      "release_observed": "2026-12-31"
+      "release_checked": "2027-01-01",
+      "release_observed": "2027-01-01"
     }
   ],
   "errors": []
